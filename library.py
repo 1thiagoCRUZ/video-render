@@ -1,5 +1,9 @@
 """Biblioteca de pecas 2D (estilo Regras da Noite): cenarios, boneco, props, overlays."""
-import cairocffi as c, math
+import math
+try:
+    import cairo as c
+except ImportError:
+    import cairocffi as c
 W, H = 1080, 1920
 CENARIOS = ["quarto_noite", "corredor", "cozinha", "sala", "rua_noite", "escada", "banheiro", "porta_olho_magico"]
 EXPRESSOES = ["neutro", "preocupado", "chocado", "apavorado", "sorriso_estranho", "dormindo"]

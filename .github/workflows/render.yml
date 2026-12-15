@@ -18,13 +18,14 @@ jobs:
       - name: Dependencias
         run: |
           sudo apt-get update -y
-          sudo apt-get install -y ffmpeg fonts-dejavu libcairo2
-          pip install cairocffi
+          sudo apt-get install -y ffmpeg fonts-dejavu libcairo2 python3-cairo
+          fc-cache -f
+          python -c "import cairo; print('pycairo', cairo.version, cairo.cairo_version_string())"
       - name: Renderizar
         run: |
           DIR="jobs/${{ inputs.job }}"
           [ -d "$DIR" ] || DIR="${{ inputs.job }}"
-          python render.py "$DIR" "out/${{ inputs.job }}.mp4"
+          python -X faulthandler render.py "$DIR" "out/${{ inputs.job }}.mp4"
       - name: Publicar no Release
         id: rel
         env:

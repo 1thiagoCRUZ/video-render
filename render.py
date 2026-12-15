@@ -2,7 +2,10 @@
 """Uso: python render.py <pasta_do_job> [saida.mp4]
 Le <job>/scenes.json e <job>/audio.pcm (PCM 16 bits, 24 kHz, mono). Sem audio.pcm, gera video mudo (teste)."""
 import sys, os, json, re, math, subprocess, wave
-import cairocffi as c
+try:
+    import cairo as c
+except ImportError:
+    import cairocffi as c
 import library as L
 W, H, FPS, PAD, SR = L.W, L.H, 30, 0.30, 24000
 job = sys.argv[1]; outp = sys.argv[2] if len(sys.argv) > 2 else os.path.join(job, "video.mp4")

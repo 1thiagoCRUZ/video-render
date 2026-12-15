@@ -1,0 +1,39 @@
+name: Renderizar video
+on:
+  workflow_dispatch:
+    inputs:
+      job:
+        description: "Nome da pasta em jobs/"
+        required: true
+      page_id:
+        description: "ID da pagina do roteiro no Notion"
+        required: true
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: Dependencias
+        run: |
+          sudo apt-get update -y
+          sudo apt-get install -y ffmpeg fonts-dejavu libcairo2
+          pip install cairocffi
+      - name: Renderizar
+        run: python render.py jobs/${{ inputs.job }} out/${{ inputs.job }}.mp4
+      - name: Publicar no Release
+        id: rel
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "video-${{ inputs.job }}" "out/${{ inputs.job }}.mp4" --title "Video ${{ inputs.job }}" --notes "gerado automaticamente"
+          echo "url=https://github.com/${{ github.repository }}/releases/download/video-${{ inputs.job }}/${{ inputs.job }}.mp4" >> "$GITHUB_OUTPUT"
+      - name: Avisar o n8n
+        if: always()
+        env:
+          N8N_WEBHOOK: ${{ secrets.N8N_WEBHOOK_URL }}
+          N8N_TOKEN: ${{ secrets.N8N_TOKEN }}
+        run: |
+          curl -sS -X POST "$N8N_WEBHOOK" -H "Content-Type: application/json" \
+            -d "{\"token\":\"$N8N_TOKEN\",\"page_id\":\"${{ inputs.page_id }}\",\"ok\":\"${{ job.status }}\",\"url\":\"${{ steps.rel.outputs.url }}\",\"run\":\"https://github.com/${{ github.repository }}/actions/runs/${{ github.run_id }}\"}"

@@ -21,7 +21,10 @@ jobs:
           sudo apt-get install -y ffmpeg fonts-dejavu libcairo2
           pip install cairocffi
       - name: Renderizar
-        run: python render.py jobs/${{ inputs.job }} out/${{ inputs.job }}.mp4
+        run: |
+          DIR="jobs/${{ inputs.job }}"
+          [ -d "$DIR" ] || DIR="${{ inputs.job }}"
+          python render.py "$DIR" "out/${{ inputs.job }}.mp4"
       - name: Publicar no Release
         id: rel
         env:
@@ -35,5 +38,6 @@ jobs:
           N8N_WEBHOOK: ${{ secrets.N8N_WEBHOOK_URL }}
           N8N_TOKEN: ${{ secrets.N8N_TOKEN }}
         run: |
+          if [ -z "$N8N_WEBHOOK" ]; then echo "sem webhook configurado, pulando"; exit 0; fi
           curl -sS -X POST "$N8N_WEBHOOK" -H "Content-Type: application/json" \
             -d "{\"token\":\"$N8N_TOKEN\",\"page_id\":\"${{ inputs.page_id }}\",\"ok\":\"${{ job.status }}\",\"url\":\"${{ steps.rel.outputs.url }}\",\"run\":\"https://github.com/${{ github.repository }}/actions/runs/${{ github.run_id }}\"}"

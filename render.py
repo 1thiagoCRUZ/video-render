@@ -1,6 +1,9 @@
 #!/usr/bin/env python3
 """Uso: python render.py <pasta_do_job> [saida.mp4]
-Le <job>/scenes.json e <job>/audio.pcm (PCM 16 bits, 24 kHz, mono). Sem audio.pcm, gera video mudo (teste)."""
+Le <job>/scenes.json e o audio do job:
+  - audio.mp3 + alignment.json (ElevenLabs com timestamps): cortes de cena e legenda exatos por palavra
+  - audio.pcm (PCM 16 bits, 24 kHz, mono): cortes ajustados pelas pausas
+Sem audio, gera video mudo (teste)."""
 import sys, os, json, re, math, subprocess, wave
 try:
     import cairo as c
@@ -11,11 +14,69 @@ W, H, FPS, PAD, SR = L.W, L.H, 30, 0.30, 24000
 job = sys.argv[1]; outp = sys.argv[2] if len(sys.argv) > 2 else os.path.join(job, "video.mp4")
 data = json.load(open(os.path.join(job, "scenes.json"), encoding="utf-8")); cenas = data["cenas"]
 pcm_path = os.path.join(job, "audio.pcm"); pcm = open(pcm_path, "rb").read() if os.path.exists(pcm_path) else None
+mp3_path = os.path.join(job, "audio.mp3"); al_path = os.path.join(job, "alignment.json")
+if pcm is None and os.path.exists(mp3_path):
+    pcm = subprocess.run(["ffmpeg", "-v", "error", "-i", mp3_path, "-f", "s16le", "-ac", "1", "-ar", str(SR), "-"], capture_output=True, check=True).stdout
+def palavras_do_alinhamento(path):
+    """alinhamento por caractere (ElevenLabs) -> lista de (inicio, fim) por palavra"""
+    al = json.load(open(path, encoding="utf-8")); al = al.get("alignment") or al.get("normalized_alignment") or al
+    ch, a, b = al["characters"], al["character_start_times_seconds"], al["character_end_times_seconds"]
+    out = []; ini = None
+    for i, x in enumerate(ch):
+        if x.isspace():
+            if ini is not None: out.append((a[ini], b[i-1])); ini = None
+        elif ini is None: ini = i
+    if ini is not None: out.append((a[ini], b[len(ch)-1]))
+    return out
+wtimes = None
+if pcm is not None and os.path.exists(al_path) and not any(cn.get("bytes") for cn in cenas):
+    try:
+        wtimes = palavras_do_alinhamento(al_path)
+        nw = sum(len(cn["texto"].split()) for cn in cenas)
+        if len(wtimes) != nw: print("alinhamento nao bate:", len(wtimes), "palavras no audio x", nw, "no roteiro; usando pausas"); wtimes = None
+    except Exception as e:
+        print("alinhamento ignorado:", e); wtimes = None
 
 def est_dur(txt):
     return sum(0.30+0.045*len(re.sub(r"\W", "", w))+(0.25 if w.endswith(",") else 0)+(0.5 if w[-1:] in ".?!" else 0) for w in txt.split())*1.05
 def clean(v, allowed, default):
     return v if v in allowed else default
+def peso_palavras(txt):
+    return sum(0.3+len(re.sub(r"\W", "", w))*1.0+(3 if w.endswith(",") else 0)+(5 if w[-1:] in ".?!" else 0) for w in txt.split())
+single = pcm is not None and not any(cn.get("bytes") for cn in cenas)
+pad = PAD
+if single and wtimes:
+    # cortes exatos: no meio da pausa entre a ultima palavra de uma cena e a primeira da proxima
+    pad = 0.0; total_s = len(pcm)/2/SR; cortes = [0.0]; k0 = 0; ini_cena = []
+    for cn in cenas:
+        n = len(cn["texto"].split()); ini_cena.append(k0); k0 += n
+    for k in range(1, len(cenas)):
+        fim_ant = wtimes[ini_cena[k]-1][1]; ini_prox = wtimes[ini_cena[k]][0]
+        cortes.append(max(min((fim_ant+ini_prox)/2, total_s), cortes[-1]+0.5))
+    cortes.append(total_s)
+    for k, cn in enumerate(cenas): cn["bytes"] = int(round((cortes[k+1]-cortes[k])*SR))*2
+    print("alinhamento exato:", round(total_s, 1), "s; cortes em", [round(x, 1) for x in cortes[1:-1]])
+elif single:
+    # um unico audio para o video todo: divide entre as cenas e ajusta cada corte para a pausa mais proxima
+    import array
+    pad = 0.0
+    a = array.array("h"); a.frombytes(pcm[:len(pcm)//2*2])
+    WIN = int(SR*0.02)
+    env = [sum(map(abs, a[i:i+WIN]))/WIN for i in range(0, len(a)-WIN, WIN)]
+    thr = max(env)*0.05
+    i0 = next(i for i, v in enumerate(env) if v > thr); i1 = max(i for i, v in enumerate(env) if v > thr)
+    s0, s1 = i0*0.02, (i1+1)*0.02; total_s = len(a)/SR
+    pesos = [peso_palavras(cn["texto"]) for cn in cenas]; tot = sum(pesos)
+    suave = [(env[max(i-1, 0)]+env[i]+env[min(i+1, len(env)-1)])/3 for i in range(len(env))]
+    cortes = [0.0]; acum = 0.0
+    for k in range(len(cenas)-1):
+        acum += pesos[k]; tb = s0+(s1-s0)*acum/tot
+        lo, hi = max(int((tb-1.4)/0.02), 0), min(int((tb+1.4)/0.02), len(suave)-1)
+        melhor = min(range(lo, hi+1), key=lambda i: (round(suave[i], 1), abs(i*0.02-tb)))
+        cortes.append(max(melhor*0.02, cortes[-1]+1.0))
+    cortes.append(total_s)
+    for k, cn in enumerate(cenas): cn["bytes"] = int((cortes[k+1]-cortes[k])*SR)*2
+    print("audio unico:", round(total_s, 1), "s; cortes em", [round(x, 1) for x in cortes[1:-1]])
 off = 0; t = 0.0; scenes = []
 audio = bytearray()
 for i, cn in enumerate(cenas):
@@ -23,8 +84,8 @@ for i, cn in enumerate(cenas):
         nb = int(cn["bytes"]) // 2 * 2; seg = pcm[off:off+nb]; off += nb; d = len(seg)/2/SR
     else:
         d = float(cn.get("dur") or est_dur(cn["texto"])); seg = bytes(int(d*SR)*2)
-    audio += seg + bytes(int(PAD*SR)*2)
-    sc = dict(cn); sc.update(d=d, L=d+PAD, t0=t,
+    audio += seg + bytes(int(pad*SR)*2)
+    sc = dict(cn); sc.update(d=d, L=d+pad, t0=t, ini=sum(len(x["texto"].split()) for x in cenas[:i]),
         cenario=clean(cn.get("cenario"), L.CENARIOS, "quarto_noite"), expressao=clean(cn.get("expressao"), L.EXPRESSOES, "neutro"),
         pose=clean(cn.get("pose"), L.POSES, "em_pe"), camera=clean(cn.get("camera"), L.CAMERAS, "zoom_lento_in"),
         props=[p for p in (cn.get("props") or []) if p in L.PROPS])
@@ -50,6 +111,9 @@ for sc in scenes:
     k = sc["d"]/sum(wt); st = []; a = sc["t0"]
     for w in wt: st.append(a); a += w*k
     en = [st[i+1] if i+1 < len(ws) else sc["t0"]+sc["d"]+0.15 for i in range(len(ws))]
+    if wtimes:
+        j = sc["ini"]; st = [wtimes[j+q][0] for q in range(len(ws))]
+        en = [wtimes[j+q+1][0] if q+1 < len(ws) else sc["t0"]+sc["d"]+0.15 for q in range(len(ws))]
     chunks = []; cur = []
     for i, w in enumerate(ws):
         cur.append(i)

@@ -1,85 +1,66 @@
 {
- "nome": "Geladeira velha",
+ "nome": "Geladeira",
  "tipo": "objeto",
- "descricao": "Geladeira velha e enferrujada com a porta amassada, proporcional a um personagem de 460 de altura",
+ "descricao": "Geladeira velha com a porta amassada e ferrugem. Âncora na base.",
  "ancora": [
   0,
   0
  ],
  "cores": {
-  "ferrugem": "#8B4513",
-  "amarelo_velho": "#D4C5A9",
-  "metal": "#A9B2B1",
-  "sombra_metal": "#7A8281",
-  "tinta": "#1A1A1A"
+  "corpo": "#E5E1D8",
+  "porta": "#D0CCC4",
+  "amassado": "#B8B3A8",
+  "ferrugem": "#8C4A32",
+  "puxador": "#A39E93"
  },
  "itens": [
   {
    "ret": [
-    -70,
-    -460,
-    140,
-    460,
-    10
+    -130,
+    -565,
+    260,
+    565,
+    12
    ],
-   "cor": "amarelo_velho",
+   "cor": "corpo",
    "traco": true
   },
   {
-   "d": "M -70 -150 L 70 -150 L 70 -146 L -70 -146 Z",
-   "cor": "tinta",
+   "ret": [
+    -120,
+    -550,
+    240,
+    535,
+    8
+   ],
+   "cor": "porta",
+   "traco": true
+  },
+  {
+   "d": "M -80 -380 C -50 -400 -20 -360 10 -380 C 40 -400 70 -370 80 -360 L 80 -260 C 50 -240 20 -270 -10 -250 C -40 -230 -70 -260 -80 -250 Z",
+   "cor": "amassado",
+   "traco": true
+  },
+  {
+   "ret": [
+    -105,
+    -340,
+    20,
+    15,
+    4
+   ],
+   "cor": "ferrugem",
    "traco": false
   },
   {
-   "d": "M -50 -420 C -20 -440 20 -400 40 -430 C 50 -445 20 -410 -20 -415 Z",
-   "cor": "sombra_metal",
-   "traco": true
-  },
-  {
-   "d": "M -50 -300 C -10 -330 20 -270 50 -310 C 60 -325 10 -290 -30 -285 Z",
-   "cor": "ferrugem",
-   "traco": true
-  },
-  {
    "ret": [
-    40,
-    -380,
-    12,
-    120,
-    6
+    60,
+    -460,
+    20,
+    160,
+    4
    ],
-   "cor": "metal",
-   "traco": true
-  },
-  {
-   "ret": [
-    40,
-    -120,
-    12,
-    180,
-    6
-   ],
-   "cor": "metal",
-   "traco": true
-  },
-  {
-   "elipse": [
-    -50,
-    -40,
-    6,
-    12
-   ],
-   "cor": "ferrugem",
-   "traco": true
-  },
-  {
-   "elipse": [
-    30,
-    -20,
-    10,
-    8
-   ],
-   "cor": "ferrugem",
+   "cor": "puxador",
    "traco": true
   }
  ]

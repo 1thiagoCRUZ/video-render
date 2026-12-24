@@ -1,0 +1,86 @@
+{
+ "nome": "Geladeira velha",
+ "tipo": "objeto",
+ "descricao": "Geladeira velha e enferrujada com a porta amassada, proporcional a um personagem de 460 de altura",
+ "ancora": [
+  0,
+  0
+ ],
+ "cores": {
+  "ferrugem": "#8B4513",
+  "amarelo_velho": "#D4C5A9",
+  "metal": "#A9B2B1",
+  "sombra_metal": "#7A8281",
+  "tinta": "#1A1A1A"
+ },
+ "itens": [
+  {
+   "ret": [
+    -70,
+    -460,
+    140,
+    460,
+    10
+   ],
+   "cor": "amarelo_velho",
+   "traco": true
+  },
+  {
+   "d": "M -70 -150 L 70 -150 L 70 -146 L -70 -146 Z",
+   "cor": "tinta",
+   "traco": false
+  },
+  {
+   "d": "M -50 -420 C -20 -440 20 -400 40 -430 C 50 -445 20 -410 -20 -415 Z",
+   "cor": "sombra_metal",
+   "traco": true
+  },
+  {
+   "d": "M -50 -300 C -10 -330 20 -270 50 -310 C 60 -325 10 -290 -30 -285 Z",
+   "cor": "ferrugem",
+   "traco": true
+  },
+  {
+   "ret": [
+    40,
+    -380,
+    12,
+    120,
+    6
+   ],
+   "cor": "metal",
+   "traco": true
+  },
+  {
+   "ret": [
+    40,
+    -120,
+    12,
+    180,
+    6
+   ],
+   "cor": "metal",
+   "traco": true
+  },
+  {
+   "elipse": [
+    -50,
+    -40,
+    6,
+    12
+   ],
+   "cor": "ferrugem",
+   "traco": true
+  },
+  {
+   "elipse": [
+    30,
+    -20,
+    10,
+    8
+   ],
+   "cor": "ferrugem",
+   "traco": true
+  }
+ ]
+}

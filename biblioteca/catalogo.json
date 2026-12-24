@@ -112,6 +112,10 @@
   "descricao": "Pedaço de papelão voando."
  },
  {
+  "peca": "objetos/geladeira",
+  "descricao": "Geladeira velha e enferrujada com a porta amassada, proporcional a um personagem de 460 de altura"
+ },
+ {
   "peca": "objetos/girando",
   "descricao": "Ícone de carregando."
  },

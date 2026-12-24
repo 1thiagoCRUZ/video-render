@@ -80,6 +80,7 @@ def gerar(job, motor, resposta=None):
     if not resposta:
         try:
             for p in extrai(gemini(prompt_pecas(cenas)))[:MAX_PECAS_NOVAS]:
+                p.pop("refazer", None)  # so uma pessoa pode mandar redesenhar
                 criar(p, motor, None)
         except (ValueError, KeyError, IndexError, OSError) as e:
             print("sem pecas novas:", e)

@@ -1,0 +1,14 @@
+{"nome": "Bia três quartos", "tipo": "personagem", "descricao": "Bia de três quartos, virada para a direita. Origem nos pés.", "ancora": [0, 0], "cores": {"pele": "#C98E66", "cabelo": "#2A1A2E", "blusa": "#D9A033", "calca": "#33415C"}, "itens": [
+  {"parte": "sombra", "elipse": [4, 2, 84, 15], "cor": "#000000", "alfa": 0.22},
+  {"parte": "perna_longe", "d": "M 16 -185 L 26 -24", "membro": 28, "cor": "calca", "volume": [4, -1]},
+  {"parte": "sapato_longe", "elipse": [36, -17, 23, 11], "cor": "sapato_claro", "traco": true},
+  {"parte": "braco_longe", "d": "M 28 -310 Q 56 -270 52 -212", "membro": 23, "cor": "blusa", "volume": [4, -1]},
+  {"parte": "mao_longe", "elipse": [52, -200, 13, 13], "cor": "pele", "traco": true},
+  {"parte": "perna_perto", "d": "M -20 -185 L -16 -20", "membro": 31, "cor": "calca", "volume": [4, -1]},
+  {"parte": "sapato_perto", "elipse": [-4, -11, 29, 13], "cor": "sapato_claro", "traco": true},
+  {"parte": "tronco", "d": "M -36 -322 C -14 -338 18 -336 34 -322 C 48 -290 46 -224 40 -180 C 18 -166 -30 -166 -48 -180 C -54 -224 -52 -292 -36 -322 Z", "cor": "blusa", "traco": true, "volume": [7, -2]},
+  {"parte": "braco_perto", "d": "M -32 -306 Q -58 -262 -40 -196", "membro": 27, "cor": "blusa", "volume": [4, -1]},
+  {"parte": "mao_perto", "elipse": [-38, -183, 16, 16], "cor": "pele", "traco": true},
+  {"parte": "gola", "d": "M -2 -320 L 14 -298 L 24 -320", "traco": 4},
+  {"peca": "personagens/bia_cabeca_34", "em": [2, -398]}
+ ]}

@@ -1,0 +1,16 @@
+{"nome": "cabine", "tipo": "cenario", "descricao": "Interior da van à noite: para-brisa, painel e banco do passageiro.", "itens": [
+  {"ret": [0, 0, 576, 1024, 0], "cor": "#1B1726"},
+  {"d": "M 44 150 L 532 150 L 560 600 L 16 600 Z", "degrade": [150, "#181238", 600, "#4A3A7A"], "cor": "#2C2458", "traco": true},
+  {"d": "M 200 600 L 268 430 L 308 430 L 376 600 Z", "cor": "#181025"},
+  {"ret": [60, 190, 70, 230, 0], "cor": "#181025", "repete": [2, 400, 0], "vel": [-190, 0], "volta": 400, "parte": "detalhe"},
+  {"elipse": [95, 250, 12, 7], "cor": "#FFE7A8", "repete": [2, 400, 0], "vel": [-190, 0], "volta": 400, "parte": "detalhe"},
+  {"luz": [95, 270, 90, 110], "cor": "#FFE7A8", "alfa": 0.3, "repete": [2, 400, 0], "vel": [-190, 0], "volta": 400, "parte": "detalhe"},
+  {"d": "M 286 450 L 286 470", "traco": 5, "contorno": "#C9B87A"},
+  {"d": "M 288 500 L 288 540", "contorno": "#C9B87A", "traco": 8},
+  {"d": "M 0 600 Q 288 560 576 600 L 576 720 L 0 720 Z", "volume": [4, -3], "cor": "#3A3F4C", "traco": true},
+  {"ret": [0, 720, 576, 304, 0], "cor": "#241F33"},
+  {"ret": [300, 700, 250, 324, 40], "cor": "#4A3550", "volume": [6, -3], "traco": true},
+  {"d": "M 326 760 L 524 760", "traco": 4},
+  {"d": "M 44 150 L 16 600", "contorno": "#0D0B14", "traco": 26},
+  {"d": "M 532 150 L 560 600", "contorno": "#0D0B14", "traco": 26}
+ ]}

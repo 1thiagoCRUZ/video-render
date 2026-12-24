@@ -1,0 +1,8 @@
+{"nome": "olhos assustado", "tipo": "rosto", "descricao": "olhos: assustado", "ancora": [0, 0], "itens": [
+  {"elipse": [-25, 0, 18, 22], "cor": "#FFFFFF", "traco": 4},
+  {"elipse": [-24, 0, 5, 6], "cor": "tinta"},
+  {"elipse": [-22.1, -4, 2, 2], "cor": "#FFFFFF"},
+  {"elipse": [25, 0, 18, 22], "cor": "#FFFFFF", "traco": 4},
+  {"elipse": [24, 0, 5, 6], "cor": "tinta"},
+  {"elipse": [25.9, -4, 2, 2], "cor": "#FFFFFF"}
+ ]}

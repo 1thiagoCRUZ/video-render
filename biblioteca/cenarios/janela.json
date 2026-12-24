@@ -1,0 +1,20 @@
+{"nome": "janela", "tipo": "cenario", "descricao": "Janela da sala vista de perto, por fora, destrancada e com a luz acesa.", "itens": [
+  {"ret": [0, 0, 576, 1024, 0], "cor": "#3B3160"},
+  {"d": "M 0 60 L 576 60", "traco": 3, "contorno": "#2C2450", "repete": [18, 0, 56]},
+  {"luz": [288, 470, 460, 480], "cor": "#DA8E60", "alfa": 0.6},
+  {"ret": [108, 250, 360, 460, 10], "cor": "#F2B25C", "traco": true},
+  {"ret": [150, 420, 120, 150, 8], "cor": "#C98E4A"},
+  {"ret": [330, 330, 90, 70, 4], "cor": "#8A5C3C", "traco": true},
+  {"elipse": [372, 590, 46, 20], "cor": "#8A5C3C"},
+  {"d": "M 372 590 L 372 710", "traco": 8},
+  {"d": "M 108 250 C 180 300 150 520 108 640 Z", "cor": "#B0483C", "traco": true},
+  {"d": "M 468 250 C 396 300 426 520 468 640 Z", "cor": "#B0483C", "traco": true},
+  {"ret": [92, 236, 392, 28, 6], "cor": "#241B3A", "traco": true},
+  {"ret": [92, 700, 392, 34, 6], "cor": "#56506E", "traco": true},
+  {"d": "M 288 250 L 288 710", "traco": 10},
+  {"d": "M 108 480 L 468 480", "traco": 10},
+  {"ret": [0, 830, 576, 194, 0], "cor": "#2B2740"},
+  {"elipse": [70, 850, 90, 60], "cor": "#1E2A2A", "traco": true},
+  {"elipse": [160, 872, 70, 44], "cor": "#1E2A2A", "traco": true},
+  {"elipse": [500, 856, 100, 66], "cor": "#1E2A2A", "traco": true}
+ ]}

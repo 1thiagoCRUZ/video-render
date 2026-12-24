@@ -18,14 +18,42 @@ jobs:
       - name: Dependencias
         run: |
           sudo apt-get update -y
-          sudo apt-get install -y ffmpeg fonts-dejavu libcairo2 python3-cairo
+          sudo apt-get install -y ffmpeg fonts-dejavu fonts-bebas-neue libcairo2 python3-cairo
           fc-cache -f
           python -c "import cairo; print('pycairo', cairo.version, cairo.cairo_version_string())"
       - name: Renderizar
+        env:
+          JOB: ${{ inputs.job }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
-          DIR="jobs/${{ inputs.job }}"
-          [ -d "$DIR" ] || DIR="${{ inputs.job }}"
-          python -X faulthandler render.py "$DIR" "out/${{ inputs.job }}.mp4"
+          DIR="jobs/$JOB"
+          [ -d "$DIR" ] || DIR="$JOB"
+          echo "DIR=$DIR" >> "$GITHUB_ENV"
+          mkdir -p out
+          # render novo (motor C++ + biblioteca); se qualquer passo falhar, sai o render antigo
+          novo() {
+            g++ -std=c++17 -O2 motor/desenhar.cpp -o "$RUNNER_TEMP/desenhar" &&
+            python motor/palavras.py "$DIR" &&
+            python motor/visual.py "$DIR" --motor "$RUNNER_TEMP/desenhar" &&
+            python motor/montagem.py "$DIR" --motor "$RUNNER_TEMP/desenhar" --largura 1080 --fonte "Bebas Neue" --saida "out/$JOB.mp4"
+          }
+          if ! novo; then
+            echo "::warning::render novo falhou (veja o log acima); usando o render antigo"
+            rm -f "out/$JOB.mp4"
+            python -X faulthandler render.py "$DIR" "out/$JOB.mp4"
+          fi
+      - name: Guardar cenas e pecas novas
+        continue-on-error: true
+        run: |
+          for f in "$DIR/visual.json" "$DIR/cenas3s.json" "$DIR/palavras.json" biblioteca; do
+            [ -e "$f" ] && git add "$f"
+          done
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "cenas do video"
+          git pull --rebase --autostash
+          git push
       - name: Publicar no Release
         id: rel
         env:

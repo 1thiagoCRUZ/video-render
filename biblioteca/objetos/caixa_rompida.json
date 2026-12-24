@@ -1,0 +1,8 @@
+{"nome": "caixa_rompida", "tipo": "objeto", "descricao": "Pacote estourado e vazio. Âncora na base.", "ancora": [0, 0], "itens": [
+  {"d": "M -60 -80 L -108 -122 L -52 -134 L -20 -84 Z", "cor": "#A8744A", "traco": true},
+  {"d": "M 60 -80 L 112 -112 L 62 -140 L 22 -84 Z", "cor": "#A8744A", "traco": true},
+  {"elipse": [0, -80, 58, 17], "cor": "#140C0A", "traco": true},
+  {"d": "M -60 -80 L -44 -64 L -30 -82 L -12 -60 L 6 -84 L 24 -62 L 40 -80 L 60 -80 L 60 0 L -60 0 Z", "volume": [5, -2], "cor": "#8A5C3C", "traco": true},
+  {"d": "M -86 4 L -60 -8 L -54 8 Z", "cor": "#A8744A", "traco": true},
+  {"d": "M 74 6 L 98 -4 L 100 12 Z", "cor": "#A8744A", "traco": true}
+ ]}

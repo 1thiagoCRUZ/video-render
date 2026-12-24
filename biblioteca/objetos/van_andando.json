@@ -1,0 +1,16 @@
+{"nome": "van_andando", "tipo": "objeto", "descricao": "Furgão rodando: rodas girando, farol e fumaça.", "ancora": [0, 0], "itens": [
+  {"luz": [330, -100, 190, 70], "cor": "#FFE7A8", "alfa": 0.45},
+  {"elipse": [0, 0, 240, 18], "cor": "#000000", "alfa": 0.3},
+  {"d": "M -228 -40 L -228 -238 Q -228 -256 -208 -256 L 80 -256 Q 104 -256 120 -236 L 176 -164 L 216 -150 Q 232 -142 232 -124 L 232 -40 Z", "volume": [6, -3], "cor": "#D8D4CC", "traco": true},
+  {"d": "M 96 -234 L 108 -234 L 158 -164 L 96 -164 Z", "cor": "#243447", "traco": true},
+  {"d": "M 72 -250 L 72 -44", "traco": 4},
+  {"d": "M -220 -112 L 222 -112", "contorno": "#D6453D", "traco": 14},
+  {"ret": [-200, -222, 150, 84, 8], "cor": "#C7C2B8", "traco": true},
+  {"ret": [214, -112, 18, 24, 5], "cor": "#FBD23A", "traco": true},
+  {"ret": [-230, -104, 10, 34, 3], "cor": "#D6453D", "traco": true},
+  {"ret": [-236, -52, 476, 18, 6], "cor": "#3A3F4C", "traco": true},
+  {"peca": "objetos/roda", "em": [-148, -34], "gira_s": 520},
+  {"peca": "objetos/roda", "em": [148, -34], "gira_s": 520},
+  {"elipse": [-270, -44, 16, 12], "cor": "#8F86B0", "alfa": 0.5, "vel": [-90, -22], "volta": 80},
+  {"elipse": [-250, -40, 11, 9], "cor": "#8F86B0", "alfa": 0.4, "vel": [-120, -14], "volta": 60}
+ ]}

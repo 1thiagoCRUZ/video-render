@@ -1,0 +1,8 @@
+{"nome": "gps_tela", "tipo": "objeto", "descricao": "GPS sem rota.", "ancora": [0, 0], "itens": [
+  {"ret": [-150, -110, 300, 220, 22], "cor": "#1B1F27", "traco": true},
+  {"ret": [-132, -92, 264, 184, 10], "cor": "#20405A"},
+  {"d": "M -132 -30 L 132 -44", "contorno": "#3D6280", "traco": 16},
+  {"d": "M -132 48 L 132 36", "contorno": "#3D6280", "traco": 16},
+  {"d": "M -50 -92 L -34 92", "contorno": "#3D6280", "traco": 16},
+  {"d": "M 66 -92 L 78 92", "contorno": "#3D6280", "traco": 16}
+ ]}

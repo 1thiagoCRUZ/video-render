@@ -1,0 +1,4 @@
+{"nome": "contorno_corpo", "tipo": "objeto", "descricao": "Silhueta vermelha de um adulto deitada no piso.", "ancora": [0, 0], "itens": [
+  {"elipse": [0, -300, 46, 50], "cor": "#F94B3C", "alfa": 0.3, "contorno": "#F94B3C", "traco": 6},
+  {"d": "M -60 -244 C -20 -260 20 -260 60 -244 L 96 -100 L 66 -92 L 46 -170 L 44 -70 L 62 90 L 22 94 L 0 -40 L -22 94 L -62 90 L -44 -70 L -46 -170 L -66 -92 L -96 -100 Z", "alfa": 0.3, "contorno": "#F94B3C", "cor": "#F94B3C", "traco": 6}
+ ]}

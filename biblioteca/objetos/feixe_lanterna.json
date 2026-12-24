@@ -1,0 +1,2 @@
+{"nome": "Feixe de lanterna", "tipo": "objeto", "descricao": "Cone de luz para a esquerda. Âncora na boca da lanterna.", "ancora": [250, 688],
+ "itens": [{"d": "M 250 680 L 0 800 L 0 960 L 250 698 Z", "degrade": [690, "#FFE7A8", 960, "#FFE7A8", 0.5, 0.06]}]}

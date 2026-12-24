@@ -1,0 +1,7 @@
+{"nome": "Vulto de olhos vermelhos", "tipo": "objeto", "descricao": "Alguém parado, só silhueta e olhos. Âncora nos pés.", "ancora": [481, 374],
+ "itens": [
+  {"elipse": [480, 312, 14, 16], "cor": "#0B0620"},
+  {"d": "M 470 326 L 490 326 L 500 374 L 462 374 Z", "cor": "#0B0620"},
+  {"elipse": [475, 311, 3, 3], "cor": "#F94B3C"},
+  {"elipse": [486, 311, 3, 3], "cor": "#F94B3C"}
+ ]}

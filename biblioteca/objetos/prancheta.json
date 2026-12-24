@@ -1,0 +1,8 @@
+{"nome": "prancheta", "tipo": "objeto", "descricao": "Prancheta com lista de entrega. Âncora no centro.", "ancora": [0, 0], "itens": [
+  {"ret": [-100, -135, 200, 270, 12], "cor": "#8A5C3C", "traco": true},
+  {"ret": [-84, -112, 168, 234, 4], "cor": "papel", "traco": true},
+  {"ret": [-34, -150, 68, 34, 8], "cor": "#8B939C", "traco": true},
+  {"d": "M -44 -82 L 62 -82", "traco": 6, "repete": [8, 0, 27]},
+  {"ret": [-70, -90, 14, 14, 3], "cor": "#4CA66A", "traco": 3, "repete": [7, 0, 27]},
+  {"ret": [-70, 99, 14, 14, 3], "cor": "vermelho", "traco": true}
+ ]}

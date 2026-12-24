@@ -1,0 +1,7 @@
+{"nome": "roda", "tipo": "objeto", "descricao": "Roda com calota raiada. Âncora no centro.", "ancora": [0, 0], "itens": [
+  {"elipse": [0, 0, 42, 42], "cor": "#17181F", "traco": true},
+  {"elipse": [0, 0, 21, 21], "cor": "#8B939C", "traco": true},
+  {"d": "M -20 0 L 20 0", "traco": 5},
+  {"d": "M 0 -20 L 0 20", "traco": 5},
+  {"elipse": [0, 0, 6, 6], "cor": "#D9DEE2", "traco": true}
+ ]}

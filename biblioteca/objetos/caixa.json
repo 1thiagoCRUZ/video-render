@@ -1,0 +1,8 @@
+{"nome": "caixa", "tipo": "objeto", "descricao": "Pacote de papelão com etiqueta. Âncora na base.", "ancora": [0, 0], "itens": [
+  {"ret": [-60, -90, 120, 90, 6], "cor": "#C08A52", "volume": [5, -2], "traco": true},
+  {"ret": [-12, -90, 24, 90, 0], "cor": "#D9B27A"},
+  {"d": "M -60 -68 L 60 -68", "traco": 3},
+  {"ret": [-46, -50, 44, 30, 3], "cor": "papel", "traco": true},
+  {"d": "M -40 -40 L -10 -40", "traco": 2.5},
+  {"d": "M -40 -30 L -18 -30", "traco": 2.5}
+ ]}

@@ -1,0 +1,5 @@
+{"nome": "papel_voando", "tipo": "objeto", "descricao": "Jornal solto rolando na rua.", "ancora": [0, 0], "itens": [
+  {"d": "M -26 -14 L 22 -20 L 28 14 L -20 18 Z", "cor": "#C9C2D6", "traco": 2.5},
+  {"d": "M -16 -6 L 16 -10", "traco": 2},
+  {"d": "M -14 4 L 18 0", "traco": 2}
+ ]}

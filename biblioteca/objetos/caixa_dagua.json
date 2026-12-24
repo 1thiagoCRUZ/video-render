@@ -1,0 +1,9 @@
+{"nome": "Caixa d'água", "tipo": "objeto", "descricao": "Caixa d'água em torre, silhueta. Âncora na base.", "ancora": [481, 720],
+ "itens": [
+  {"d": "M 448 470 L 430 720", "traco": 10, "contorno": "#181025"},
+  {"d": "M 512 470 L 532 720", "traco": 10, "contorno": "#181025"},
+  {"d": "M 444 530 L 524 620", "traco": 5, "contorno": "#181025"},
+  {"d": "M 518 530 L 438 620", "traco": 5, "contorno": "#181025"},
+  {"ret": [430, 390, 100, 86, 14], "cor": "#181025"},
+  {"d": "M 424 394 L 480 358 L 536 394 Z", "cor": "#181025"}
+ ]}

@@ -1,0 +1,4 @@
+{"nome": "sobrancelhas neutro", "tipo": "rosto", "descricao": "sobrancelhas: neutro", "ancora": [0, 0], "itens": [
+  {"d": "M -39 -3 Q -26 -7 -12 -3", "traco": 5},
+  {"d": "M 12 -3 Q 26 -7 39 -3", "traco": 5}
+ ]}

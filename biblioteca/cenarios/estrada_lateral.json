@@ -1,0 +1,13 @@
+{"nome": "estrada_lateral", "tipo": "cenario", "descricao": "Rua vista de lado com a paisagem passando.", "itens": [
+  {"peca": "cenarios/ceu_estrelado"},
+  {"peca": "objetos/lua", "em": [440, 300], "escala": 0.28},
+  {"peca": "objetos/faixa_predios", "em": [0, 0], "vel": [-70, 0], "volta": 898},
+  {"peca": "objetos/faixa_predios", "em": [898, 0], "vel": [-70, 0], "volta": 898},
+  {"ret": [0, 700, 576, 324, 0], "cor": "#2B2740", "degrade": [700, "#3C3352", 1024, "#171422"]},
+  {"d": "M 0 700 L 576 700", "traco": true},
+  {"d": "M 0 790 L 576 790", "contorno": "#0D0B18", "traco": 4},
+  {"ret": [0, 930, 80, 14, 4], "cor": "#C9B87A", "repete": [6, 160, 0], "vel": [-520, 0], "volta": 160},
+  {"d": "M 0 800 L 0 470 Q 0 440 34 440", "traco": 12, "contorno": "#0D0B18", "repete": [3, 420, 0], "vel": [-330, 0], "volta": 420},
+  {"elipse": [40, 446, 18, 9], "cor": "#FFE7A8", "repete": [3, 420, 0], "vel": [-330, 0], "volta": 420},
+  {"luz": [40, 480, 120, 150], "cor": "#FFE7A8", "alfa": 0.35, "repete": [3, 420, 0], "vel": [-330, 0], "volta": 420}
+ ]}

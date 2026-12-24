@@ -1,0 +1,282 @@
+[
+ {
+  "peca": "personagens/bia",
+  "descricao": "Porteira da noite: cabelo chanel roxo-escuro, presilha vermelha, moletom mostarda, lanterna. Origem nos pés."
+ },
+ {
+  "peca": "personagens/bia_34",
+  "descricao": "Bia de três quartos, virada para a direita. Origem nos pés."
+ },
+ {
+  "peca": "personagens/bia_cabeca_34",
+  "descricao": "Cabeça da Bia de três quartos, virada para a direita."
+ },
+ {
+  "peca": "personagens/bia_cabeca_frente",
+  "descricao": "Cabeça da Bia de frente; o rosto muda com a expressão."
+ },
+ {
+  "peca": "personagens/bia_frente",
+  "descricao": "Bia de frente, braços soltos. Origem nos pés."
+ },
+ {
+  "peca": "personagens/bia_rig_34",
+  "descricao": "Bia articulada, três quartos para a direita (espelhar para a esquerda). Origem nos pés."
+ },
+ {
+  "peca": "personagens/bia_rig_frente",
+  "descricao": "Bia articulada, de frente. Origem nos pés. Use com \"pose\"."
+ },
+ {
+  "peca": "personagens/bia_tronco_34",
+  "descricao": "Tronco, braços e cabeça da Bia de três quartos."
+ },
+ {
+  "peca": "personagens/bia_tronco_frente",
+  "descricao": "Tronco, braços e cabeça da Bia de frente."
+ },
+ {
+  "peca": "personagens/vigia",
+  "descricao": "Vigia noturno: boné azul, jaqueta, cinto, lanterna na mão. Origem nos pés."
+ },
+ {
+  "peca": "objetos/balanco",
+  "descricao": "Retrovisor com pingente que balança."
+ },
+ {
+  "peca": "objetos/botao_elevador",
+  "descricao": "Botão de chamada aceso."
+ },
+ {
+  "peca": "objetos/brilho_lanterna",
+  "descricao": "Halo na boca da lanterna."
+ },
+ {
+  "peca": "objetos/caixa",
+  "descricao": "Pacote de papelão com etiqueta. Âncora na base."
+ },
+ {
+  "peca": "objetos/caixa_dagua",
+  "descricao": "Caixa d'água em torre, silhueta. Âncora na base."
+ },
+ {
+  "peca": "objetos/caixa_rompida",
+  "descricao": "Pacote estourado e vazio. Âncora na base."
+ },
+ {
+  "peca": "objetos/caixa_sem_etiqueta",
+  "descricao": "Pacote sem etiqueta, mais escuro. Âncora na base."
+ },
+ {
+  "peca": "objetos/capo",
+  "descricao": "Frente da van: capô, grade e faróis, desenhada por cima do motorista."
+ },
+ {
+  "peca": "objetos/cartao_contador",
+  "descricao": "Cartão escuro no canto para o contador da história (texto vem da legenda)."
+ },
+ {
+  "peca": "objetos/casa_janela_acesa",
+  "descricao": "Casa escura com uma janela amarela. Âncora na base."
+ },
+ {
+  "peca": "objetos/cerca",
+  "descricao": "Cerca de ripas pontudas, largura da tela. Âncora na base."
+ },
+ {
+  "peca": "objetos/cheiro",
+  "descricao": "Fios de cheiro subindo. Âncora na base."
+ },
+ {
+  "peca": "objetos/clarao",
+  "descricao": "Clarão de estouro."
+ },
+ {
+  "peca": "objetos/contorno_corpo",
+  "descricao": "Silhueta vermelha de um adulto deitada no piso."
+ },
+ {
+  "peca": "objetos/elevador",
+  "descricao": "Portas de metal entreabertas, visor vermelho com seta. Âncora na base."
+ },
+ {
+  "peca": "objetos/faixa_predios",
+  "descricao": "Fileira de prédios para rolar."
+ },
+ {
+  "peca": "objetos/feixe_lanterna",
+  "descricao": "Cone de luz para a esquerda. Âncora na boca da lanterna."
+ },
+ {
+  "peca": "objetos/fragmento",
+  "descricao": "Pedaço de papelão voando."
+ },
+ {
+  "peca": "objetos/girando",
+  "descricao": "Ícone de carregando."
+ },
+ {
+  "peca": "objetos/gps",
+  "descricao": "Aparelho de GPS com mapa e rota vermelha. Âncora no centro."
+ },
+ {
+  "peca": "objetos/gps_tela",
+  "descricao": "GPS sem rota."
+ },
+ {
+  "peca": "objetos/interrogacao",
+  "descricao": "Ponto de interrogação vermelho."
+ },
+ {
+  "peca": "objetos/lanterna",
+  "descricao": "Lanterna de mão cinza. Âncora na empunhadura."
+ },
+ {
+  "peca": "objetos/lua",
+  "descricao": "Lua grande com halo e crateras. Âncora no centro."
+ },
+ {
+  "peca": "objetos/morros",
+  "descricao": "Silhueta de morros ao fundo, largura da tela."
+ },
+ {
+  "peca": "objetos/olhos_no_escuro",
+  "descricao": "Dois olhos claros brilhando numa fresta escura."
+ },
+ {
+  "peca": "objetos/ondas_vibracao",
+  "descricao": "Arcos de vibração em volta de algo."
+ },
+ {
+  "peca": "objetos/papel_voando",
+  "descricao": "Jornal solto rolando na rua."
+ },
+ {
+  "peca": "objetos/pilha_caixas",
+  "descricao": "Seis pacotes empilhados. Âncora na base."
+ },
+ {
+  "peca": "objetos/pingente",
+  "descricao": "Aromatizador pendurado no retrovisor."
+ },
+ {
+  "peca": "objetos/ponteiro",
+  "descricao": "Ponteiro fino."
+ },
+ {
+  "peca": "objetos/porta_van",
+  "descricao": "Folha da porta traseira vista por dentro."
+ },
+ {
+  "peca": "objetos/prancheta",
+  "descricao": "Prancheta com lista de entrega. Âncora no centro."
+ },
+ {
+  "peca": "objetos/prancheta_mao",
+  "descricao": "Prancheta pequena, na mão."
+ },
+ {
+  "peca": "objetos/quadro_avisos",
+  "descricao": "Mural laranja com dois papéis. Âncora na base."
+ },
+ {
+  "peca": "objetos/relogio",
+  "descricao": "Relógio de parede marcando 2h, ponteiro de segundos girando."
+ },
+ {
+  "peca": "objetos/roda",
+  "descricao": "Roda com calota raiada. Âncora no centro."
+ },
+ {
+  "peca": "objetos/rota_1",
+  "descricao": "Rota original."
+ },
+ {
+  "peca": "objetos/rota_2",
+  "descricao": "Rota recalculada, dá a volta."
+ },
+ {
+  "peca": "objetos/van",
+  "descricao": "Furgão de entrega visto de lado, frente para a direita. Âncora no chão, no meio."
+ },
+ {
+  "peca": "objetos/van_andando",
+  "descricao": "Furgão rodando: rodas girando, farol e fumaça."
+ },
+ {
+  "peca": "objetos/van_traseira",
+  "descricao": "Traseira da van com as portas abertas. Âncora no chão."
+ },
+ {
+  "peca": "objetos/visor_peso",
+  "descricao": "Painel da balança do compartimento (número vem da legenda)."
+ },
+ {
+  "peca": "objetos/visto",
+  "descricao": "Marca de conferido."
+ },
+ {
+  "peca": "objetos/volante",
+  "descricao": "Volante. Âncora no centro."
+ },
+ {
+  "peca": "objetos/vulto",
+  "descricao": "Alguém parado, só silhueta e olhos. Âncora nos pés."
+ },
+ {
+  "peca": "objetos/zzz",
+  "descricao": "Letras de sono subindo."
+ },
+ {
+  "peca": "cenarios/cabine",
+  "descricao": "Interior da van à noite: para-brisa, painel e banco do passageiro."
+ },
+ {
+  "peca": "cenarios/carroceria",
+  "descricao": "Compartimento de carga da van por dentro."
+ },
+ {
+  "peca": "cenarios/ceu_estrelado",
+  "descricao": "Degradê anil com estrelas."
+ },
+ {
+  "peca": "cenarios/chao_estrada",
+  "descricao": "Chão iluminado da metade de baixo."
+ },
+ {
+  "peca": "cenarios/corredor_predio",
+  "descricao": "Parede verde-clara com luz, lambri e piso."
+ },
+ {
+  "peca": "cenarios/estrada_lateral",
+  "descricao": "Rua vista de lado com a paisagem passando."
+ },
+ {
+  "peca": "cenarios/fachada_casa",
+  "descricao": "Frente de uma casa à noite, janela acesa e destrancada."
+ },
+ {
+  "peca": "cenarios/frente_van",
+  "descricao": "Para-brisa visto de fora, à noite."
+ },
+ {
+  "peca": "cenarios/galpao",
+  "descricao": "Centro de distribuição: parede, prateleiras, portão e piso."
+ },
+ {
+  "peca": "cenarios/janela",
+  "descricao": "Janela da sala vista de perto, por fora, destrancada e com a luz acesa."
+ },
+ {
+  "peca": "cenarios/rodovia",
+  "descricao": "Pátio do centro de distribuição na beira da rodovia, à noite."
+ },
+ {
+  "peca": "cenarios/rua_deserta",
+  "descricao": "Rua vazia à noite com prédios apagados."
+ },
+ {
+  "peca": "cenarios/viaduto",
+  "descricao": "Cruzamento escuro embaixo de um viaduto."
+ }
+]

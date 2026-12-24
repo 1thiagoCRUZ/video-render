@@ -1,0 +1,4 @@
+{"nome": "tenis", "tipo": "personagem", "descricao": "Tênis visto de frente; origem no tornozelo.", "ancora": [0, 0], "cores": {"pele": "#C98E66", "cabelo": "#2A1A2E", "blusa": "#D9A033", "punho": "#B07E22", "calca": "#33415C", "bolso": "#C38E28"}, "itens": [
+  {"elipse": [0, 10, 26, 14], "cor": "sapato_claro", "traco": true, "volume": [3, -3]},
+  {"d": "M -12 5 L 12 5", "traco": 2.5}
+ ]}

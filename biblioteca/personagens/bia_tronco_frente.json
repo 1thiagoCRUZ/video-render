@@ -1,0 +1,13 @@
+{"nome": "bia_tronco_frente", "tipo": "personagem", "descricao": "Tronco, braços e cabeça da Bia de frente.", "ancora": [0, -178], "cores": {"pele": "#C98E66", "cabelo": "#2A1A2E", "blusa": "#D9A033", "punho": "#B07E22", "calca": "#33415C", "bolso": "#C38E28"}, "itens": [
+  {"d": "M -15 -342 L -15 -312 L 15 -312 L 15 -342", "cor": "pele", "traco": true},
+  {"d": "M -44 -316 C -28 -334 -14 -332 0 -326 C 14 -332 28 -334 44 -316 C 56 -286 52 -236 50 -176 C 26 -164 -26 -164 -50 -176 C -52 -236 -56 -286 -44 -316 Z", "cor": "blusa", "traco": true, "volume": [7, -2]},
+  {"d": "M -48 -186 C -22 -176 22 -176 48 -186", "traco": 3},
+  {"d": "M -30 -222 L 30 -222 L 38 -192 L -38 -192 Z", "cor": "bolso", "traco": 3.5},
+  {"d": "M -20 -326 Q 0 -304 20 -326", "traco": 4},
+  {"d": "M -8 -312 L -10 -276", "traco": 2.5},
+  {"d": "M 8 -312 L 10 -276", "traco": 2.5},
+  {"segurado": true, "em": [0, -212], "escala": 0.78},
+  {"parte": "braco_e", "osso": {"de": [-42, -308], "comp": [60, 56], "juntas": ["ombro_e", "cotovelo_e"], "ponta": "maos/aberta", "espelha_ponta": false}, "membro": 25, "cor": "blusa"},
+  {"parte": "braco_d", "osso": {"de": [42, -308], "comp": [60, 56], "juntas": ["ombro_d", "cotovelo_d"], "ponta": "maos/aberta", "espelha_ponta": true}, "membro": 25, "cor": "blusa"},
+  {"peca": "personagens/bia_cabeca_frente", "em": [0, -398], "junta": "cabeca"}
+ ]}

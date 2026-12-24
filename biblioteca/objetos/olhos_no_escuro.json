@@ -1,0 +1,6 @@
+{"nome": "Olhos no escuro", "tipo": "objeto", "descricao": "Dois olhos claros brilhando numa fresta escura.", "ancora": [439, 420],
+ "itens": [
+  {"luz": [439, 420, 60, 40], "cor": "#FFF2C4", "alfa": 0.22},
+  {"elipse": [426, 420, 7, 10], "cor": "#FFF2C4"},
+  {"elipse": [453, 420, 7, 10], "cor": "#FFF2C4"}
+ ]}

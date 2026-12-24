@@ -1,0 +1,4 @@
+{"nome": "olhos fechado", "tipo": "rosto", "descricao": "olhos: fechado", "ancora": [0, 0], "itens": [
+  {"d": "M -38 0 Q -24 8 -10 0", "traco": 5},
+  {"d": "M 10 0 Q 24 8 38 0", "traco": 5}
+ ]}

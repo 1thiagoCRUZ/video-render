@@ -1,0 +1,18 @@
+{"nome": "van_traseira", "tipo": "objeto", "descricao": "Traseira da van com as portas abertas. Âncora no chão.", "ancora": [0, 0], "itens": [
+  {"elipse": [0, 0, 230, 20], "cor": "#000000", "alfa": 0.3},
+  {"ret": [-178, -520, 356, 452, 26], "cor": "#D8D4CC", "volume": [6, -3], "traco": true},
+  {"ret": [-148, -488, 296, 392, 8], "cor": "#20283A", "traco": true},
+  {"d": "M -148 -96 L -96 -170 L 96 -170 L 148 -96 Z", "cor": "#2E3340", "traco": true},
+  {"ret": [-96, -440, 192, 270, 4], "cor": "#3A4152", "traco": true},
+  {"d": "M -68 -430 L -68 -180", "traco": 4, "contorno": "#2A3040", "repete": [5, 34, 0]},
+  {"luz": [0, -450, 150, 110], "cor": "#FFF1C2", "alfa": 0.35},
+  {"d": "M -178 -508 L -268 -470 L -268 -60 L -178 -84 Z", "volume": [5, -2], "cor": "#C7C2B8", "traco": true},
+  {"d": "M 178 -508 L 268 -470 L 268 -60 L 178 -84 Z", "volume": [-5, -2], "cor": "#C7C2B8", "traco": true},
+  {"ret": [-250, -420, 54, 120, 6], "cor": "#243447", "traco": true},
+  {"ret": [196, -420, 54, 120, 6], "cor": "#243447", "traco": true},
+  {"ret": [-186, -78, 372, 30, 8], "cor": "#3A3F4C", "traco": true},
+  {"ret": [-168, -72, 44, 18, 4], "cor": "#D6453D", "traco": true},
+  {"ret": [124, -72, 44, 18, 4], "cor": "#D6453D", "traco": true},
+  {"ret": [-160, -48, 64, 48, 12], "cor": "#17181F", "traco": true},
+  {"ret": [96, -48, 64, 48, 12], "cor": "#17181F", "traco": true}
+ ]}

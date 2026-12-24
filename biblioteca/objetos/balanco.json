@@ -1,0 +1,5 @@
+{"nome": "balanco", "tipo": "objeto", "descricao": "Retrovisor com pingente que balança.", "ancora": [0, 0], "itens": [
+  {"d": "M 0 -40 L 0 -6", "contorno": "#0D0B14", "traco": 8},
+  {"ret": [-62, -12, 124, 40, 14], "cor": "#17181F", "traco": true},
+  {"peca": "objetos/pingente", "em": [0, 28], "junta": "pendulo"}
+ ]}

@@ -1,0 +1,8 @@
+{"nome": "olhos bravo", "tipo": "rosto", "descricao": "olhos: bravo", "ancora": [0, 0], "itens": [
+  {"d": "M -41 -11 L -7 3 C -7 24 -41 24 -41 -11 Z", "cor": "#FFFFFF", "traco": 4},
+  {"elipse": [-21, 6, 7.5, 8], "cor": "tinta"},
+  {"elipse": [-18, 3, 2.6, 2.6], "cor": "#FFFFFF"},
+  {"d": "M 7 3 L 41 -11 C 41 24 7 24 7 3 Z", "cor": "#FFFFFF", "traco": 4},
+  {"elipse": [21, 6, 7.5, 8], "cor": "tinta"},
+  {"elipse": [24, 3, 2.6, 2.6], "cor": "#FFFFFF"}
+ ]}

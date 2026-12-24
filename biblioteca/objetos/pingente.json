@@ -1,0 +1,4 @@
+{"nome": "pingente", "tipo": "objeto", "descricao": "Aromatizador pendurado no retrovisor.", "ancora": [0, 0], "itens": [
+  {"d": "M 0 0 L 0 62", "contorno": "#0D0B14", "traco": 3},
+  {"d": "M 0 56 L -22 96 L -10 96 L -26 126 L 26 126 L 10 96 L 22 96 Z", "cor": "#2E8B4E", "traco": true}
+ ]}

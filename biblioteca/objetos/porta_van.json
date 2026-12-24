@@ -1,0 +1,7 @@
+{"nome": "porta_van", "tipo": "objeto", "descricao": "Folha da porta traseira vista por dentro.", "ancora": [0, 0], "itens": [
+  {"ret": [-150, -520, 300, 1040, 14], "cor": "#5D6678", "traco": true},
+  {"ret": [-118, -480, 236, 420, 10], "cor": "#4B5263", "traco": true},
+  {"ret": [-118, 20, 236, 450, 10], "cor": "#4B5263", "traco": true},
+  {"ret": [-20, -40, 40, 64, 6], "cor": "#2E3340", "traco": true},
+  {"d": "M -96 -440 L -96 -100", "traco": 6, "contorno": "#3A4152", "repete": [5, 48, 0]}
+ ]}

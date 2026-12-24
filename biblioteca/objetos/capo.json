@@ -1,0 +1,12 @@
+{"nome": "capo", "tipo": "objeto", "descricao": "Frente da van: capô, grade e faróis, desenhada por cima do motorista.", "itens": [
+  {"d": "M -40 640 Q 288 590 616 640 L 640 1060 L -70 1060 Z", "volume": [5, -4], "cor": "#D8D4CC", "traco": true},
+  {"d": "M 40 668 Q 288 632 536 668", "traco": 5},
+  {"ret": [160, 730, 256, 110, 18], "cor": "#3A3F4C", "traco": true},
+  {"d": "M 180 756 L 396 756", "traco": 8, "contorno": "#17181F", "repete": [4, 0, 22]},
+  {"elipse": [82, 778, 48, 38], "cor": "#FFF1C2", "traco": true},
+  {"elipse": [494, 778, 48, 38], "cor": "#FFF1C2", "traco": true},
+  {"luz": [82, 778, 160, 130], "cor": "#FFE7A8", "alfa": 0.6},
+  {"luz": [494, 778, 160, 130], "cor": "#FFE7A8", "alfa": 0.6},
+  {"ret": [20, 872, 536, 60, 20], "cor": "#8B939C", "traco": true},
+  {"ret": [228, 884, 120, 36, 6], "cor": "#F4E7CE", "traco": true}
+ ]}

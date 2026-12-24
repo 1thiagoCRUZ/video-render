@@ -1,0 +1,10 @@
+{"nome": "Corredor do prédio", "tipo": "cenario", "descricao": "Parede verde-clara com luz, lambri e piso.",
+ "itens": [
+  {"ret": [0, 0, 576, 1024], "cor": "#93B5AE"},
+  {"luz": [250, 380, 470, 600], "cor": "#D4E8DF", "alfa": 0.95},
+  {"ret": [0, 610, 576, 176], "cor": "#6F938E"},
+  {"d": "M 0 610 L 576 610", "traco": 5},
+  {"d": "M 34 616 L 34 782", "traco": 3, "contorno": "tinta", "contorno_alfa": 0.35, "repete": [8, 74, 0]},
+  {"ret": [0, 786, 576, 238], "degrade": [786, "#70604F", 1024, "#362E28"]},
+  {"d": "M 0 786 L 576 786", "traco": 5}
+ ]}

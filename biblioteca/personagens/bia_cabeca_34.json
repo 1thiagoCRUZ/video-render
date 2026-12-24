@@ -1,0 +1,13 @@
+{"nome": "bia_cabeca_34", "tipo": "personagem", "descricao": "Cabeça da Bia de três quartos, virada para a direita.", "ancora": [0, -398], "cores": {"pele": "#C98E66", "cabelo": "#2A1A2E", "blusa": "#D9A033", "calca": "#33415C"}, "itens": [
+  {"parte": "cabelo_atras", "d": "M -84 -412 C -88 -520 76 -522 74 -420 C 74 -398 78 -372 62 -350 C 34 -352 4 -340 -30 -340 C -56 -334 -84 -340 -92 -346 C -78 -362 -86 -386 -84 -412 Z", "cor": "cabelo", "traco": true, "volume": [6, -3]},
+  {"parte": "cabeca", "d": "M -56 -410 C -58 -452 -30 -464 6 -464 C 46 -464 70 -440 68 -404 C 68 -396 76 -388 68 -380 C 64 -348 40 -332 14 -332 C -26 -332 -54 -362 -56 -410 Z", "cor": "pele", "traco": true, "volume": [6, -3]},
+  {"parte": "orelha", "elipse": [-44, -386, 11, 15], "cor": "pele", "traco": true},
+  {"parte": "franja", "d": "M -66 -384 C -86 -488 72 -508 72 -416 C 62 -436 50 -446 36 -446 C 16 -418 -28 -412 -38 -428 C -48 -418 -52 -396 -66 -384 Z", "cor": "cabelo", "traco": true},
+  {"parte": "presilha", "elipse": [-28, -460, 9, 9], "cor": "vermelho", "traco": 4},
+  {"peca": "rostos/sobrancelhas/{expressao}", "em": [17, -422], "escala": [0.86, 1]},
+  {"peca": "rostos/olhos/{expressao}", "em": [17, -392], "escala": [0.86, 1]},
+  {"peca": "rostos/boca/{expressao}", "em": [20, -350], "escala": [0.86, 1]},
+  {"parte": "nariz", "d": "M 53 -373 Q 64 -364 53 -360", "traco": 4},
+  {"parte": "bochecha", "elipse": [-20, -362, 11, 7], "cor": "vermelho", "alfa": 0.28},
+  {"parte": "bochecha", "elipse": [56, -364, 8, 6], "cor": "vermelho", "alfa": 0.28}
+ ]}

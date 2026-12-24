@@ -1,0 +1,8 @@
+{"nome": "olhos triste", "tipo": "rosto", "descricao": "olhos: triste", "ancora": [0, 0], "itens": [
+  {"elipse": [-24, 0, 16, 18], "cor": "#FFFFFF", "traco": 4},
+  {"elipse": [-24, 5, 11, 12], "cor": "tinta"},
+  {"elipse": [-19.1, 1, 5, 5], "cor": "#FFFFFF"},
+  {"elipse": [24, 0, 16, 18], "cor": "#FFFFFF", "traco": 4},
+  {"elipse": [24, 5, 11, 12], "cor": "tinta"},
+  {"elipse": [28.9, 1, 5, 5], "cor": "#FFFFFF"}
+ ]}

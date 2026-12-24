@@ -1,0 +1,6 @@
+{"nome": "Cerca", "tipo": "objeto", "descricao": "Cerca de ripas pontudas, largura da tela. Âncora na base.", "ancora": [288, 772],
+ "itens": [
+  {"d": "M 12 700 L 20 688 L 28 700 L 28 772 L 12 772 Z", "cor": "#181025", "repete": [13, 46, 0]},
+  {"d": "M 27 700 L 27 768", "traco": 2.5, "contorno": "#7E6BB0", "contorno_alfa": 0.8, "repete": [13, 46, 0]},
+  {"d": "M 0 724 L 576 724", "traco": 7, "contorno": "#181025"}
+ ]}

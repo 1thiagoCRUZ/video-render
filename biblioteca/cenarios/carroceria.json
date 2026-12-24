@@ -1,0 +1,20 @@
+{"nome": "carroceria", "tipo": "cenario", "descricao": "Compartimento de carga da van por dentro.", "itens": [
+  {"ret": [0, 0, 576, 1024, 0], "cor": "#4B5263"},
+  {"d": "M 0 0 L 110 190 L 110 700 L 0 900 Z", "cor": "#5D6678", "traco": true},
+  {"d": "M 576 0 L 466 190 L 466 700 L 576 900 Z", "cor": "#5D6678", "traco": true},
+  {"ret": [110, 190, 356, 510, 0], "cor": "#3A4152", "traco": true},
+  {"d": "M 156 200 L 156 690", "traco": 5, "contorno": "#2A3040", "repete": [7, 44, 0]},
+  {"d": "M 0 0 L 576 0 L 466 190 L 110 190 Z", "cor": "#343A4A", "traco": true},
+  {"d": "M 0 900 L 110 700 L 466 700 L 576 900 L 576 1024 L 0 1024 Z", "cor": "#2E3340", "traco": true},
+  {"d": "M 40 940 L 140 710", "traco": 4, "contorno": "#1E222D", "repete": [5, 124, 0]},
+  {"elipse": [288, 150, 54, 12], "cor": "#FFF1C2", "traco": true},
+  {"luz": [288, 230, 240, 300], "cor": "#FFF1C2", "alfa": 0.3},
+  {"d": "M 124 220 L 124 690", "traco": 9, "contorno": "#8B939C", "repete": [2, 328, 0], "parte": "detalhe"},
+  {"d": "M 120 330 L 456 330", "traco": 8, "contorno": "#2A3040", "repete": [2, 0, 190], "parte": "detalhe"},
+  {"elipse": [134, 330, 5, 5], "cor": "#8B939C", "repete": [9, 40, 0], "parte": "detalhe"},
+  {"elipse": [134, 520, 5, 5], "cor": "#8B939C", "repete": [9, 40, 0], "parte": "detalhe"},
+  {"d": "M 30 430 L 96 446 L 96 540 L 30 552 Z", "cor": "#8A5C3C", "traco": true, "parte": "detalhe"},
+  {"d": "M 546 380 L 482 402 L 482 500 L 546 512 Z", "cor": "#8A5C3C", "traco": true, "parte": "detalhe"},
+  {"d": "M 20 300 L 100 700", "contorno": "#D9A033", "traco": 7, "parte": "detalhe"},
+  {"d": "M 556 300 L 476 700", "contorno": "#D9A033", "traco": 7, "parte": "detalhe"}
+ ]}

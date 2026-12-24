@@ -1,0 +1,4 @@
+{"nome": "interrogacao", "tipo": "objeto", "descricao": "Ponto de interrogação vermelho.", "ancora": [0, 0], "itens": [
+  {"d": "M -26 -96 C -26 -140 38 -140 34 -98 C 32 -74 2 -74 2 -44", "contorno": "#F94B3C", "traco": 18},
+  {"elipse": [2, -10, 11, 11], "cor": "#F94B3C"}
+ ]}

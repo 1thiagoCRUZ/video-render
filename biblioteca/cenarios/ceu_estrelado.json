@@ -1,0 +1,5 @@
+{"nome": "Céu estrelado", "tipo": "cenario", "descricao": "Degradê anil com estrelas.",
+ "itens": [
+  {"ret": [0, 0, 576, 1024], "degrade": [0, "#181238", 660, "#3C2D69"]},
+  {"estrelas": {"n": 70, "semente": 7, "area": [576, 520], "raio": 1.6}, "cor": "#B5ACC0", "alfa": 0.7}
+ ]}

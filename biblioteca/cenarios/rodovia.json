@@ -1,0 +1,20 @@
+{"nome": "rodovia", "tipo": "cenario", "descricao": "Pátio do centro de distribuição na beira da rodovia, à noite.", "itens": [
+  {"peca": "cenarios/ceu_estrelado"},
+  {"d": "M 0 620 C 140 560 260 640 400 590 C 480 570 540 590 576 600 L 576 660 L 0 660 Z", "cor": "#281F4A"},
+  {"ret": [-20, 360, 330, 360, 4], "cor": "#59606B", "volume": [5, -3], "traco": true},
+  {"ret": [-20, 340, 350, 40, 4], "cor": "#3A3F4C", "traco": true},
+  {"ret": [20, 430, 240, 60, 8], "cor": "#D9A033", "traco": true},
+  {"d": "M 44 460 L 236 460", "traco": 10},
+  {"ret": [40, 540, 90, 180, 0], "cor": "#20283A", "traco": true},
+  {"ret": [170, 540, 90, 180, 0], "cor": "#20283A", "traco": true},
+  {"d": "M 46 558 L 124 558", "traco": 3, "contorno": "#3C465C", "repete": [6, 0, 24]},
+  {"luz": [85, 540, 90, 120], "cor": "#FFE7A8", "alfa": 0.4},
+  {"luz": [215, 540, 90, 120], "cor": "#FFE7A8", "alfa": 0.4},
+  {"ret": [0, 660, 576, 70, 0], "cor": "#17181F"},
+  {"ret": [0, 692, 46, 6, 2], "cor": "#C9B87A", "repete": [8, 100, 0], "vel": [-160, 0], "volta": 100},
+  {"ret": [-140, 668, 104, 34, 6], "cor": "#8B939C", "vel": [420, 0], "volta": 900},
+  {"elipse": [-36, 690, 26, 10], "cor": "#FFF1C2", "vel": [420, 0], "volta": 900},
+  {"ret": [0, 720, 576, 304, 0], "cor": "#3C3352", "degrade": [720, "#3C3352", 1024, "#1A1626"]},
+  {"d": "M 0 724 L 576 724", "traco": true},
+  {"d": "M 60 1024 L 120 760", "traco": 6, "contorno": "#8F86B0", "repete": [5, 120, 0]}
+ ]}

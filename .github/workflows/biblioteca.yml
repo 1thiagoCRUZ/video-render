@@ -1,0 +1,34 @@
+name: Criar pecas da biblioteca
+on:
+  workflow_dispatch:
+    inputs:
+      pedidos:
+        description: 'JSON: [{"tipo":"objeto","nome":"geladeira","descricao":"geladeira velha"}]'
+        required: true
+concurrency: biblioteca
+jobs:
+  criar:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: Compilar o motor
+        run: g++ -std=c++17 -O2 motor/desenhar.cpp -o "$RUNNER_TEMP/desenhar"
+      - name: Gerar as pecas
+        env:
+          PEDIDOS: ${{ inputs.pedidos }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          printf '%s' "$PEDIDOS" > "$RUNNER_TEMP/pedidos.json"
+          python motor/gerar_peca.py --motor "$RUNNER_TEMP/desenhar" --pedidos "$RUNNER_TEMP/pedidos.json"
+      - name: Salvar na biblioteca
+        if: always()
+        run: |
+          git add biblioteca
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "biblioteca: novas pecas"
+          git pull --rebase
+          git push

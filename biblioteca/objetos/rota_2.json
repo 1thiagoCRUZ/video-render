@@ -1,0 +1,6 @@
+{"nome": "rota_2", "tipo": "objeto", "descricao": "Rota recalculada, dá a volta.", "ancora": [0, 0], "itens": [
+  {"d": "M -90 92 L -84 44 L 36 40 L 32 -36 L -44 -40 L -48 44", "contorno": "#FBD23A", "traco": 9},
+  {"elipse": [-48, 44, 15, 15], "cor": "#F94B3C", "traco": true},
+  {"elipse": [-48, 44, 5, 5], "cor": "#FFFFFF"},
+  {"d": "M -100 76 L -86 50 L -72 78 L -86 70 Z", "cor": "#FBD23A", "traco": 3}
+ ]}

@@ -1,0 +1,12 @@
+{"nome": "bia_tronco_34", "tipo": "personagem", "descricao": "Tronco, braços e cabeça da Bia de três quartos.", "ancora": [0, -178], "cores": {"pele": "#C98E66", "cabelo": "#2A1A2E", "blusa": "#D9A033", "punho": "#B07E22", "calca": "#33415C", "bolso": "#C38E28"}, "itens": [
+  {"parte": "braco_longe", "osso": {"de": [24, -306], "comp": [58, 54], "juntas": ["ombro_d", "cotovelo_d"], "ponta": "maos/aberta", "espelha_ponta": true}, "membro": 22, "cor": "blusa"},
+  {"d": "M -12 -342 L -10 -310 L 18 -310 L 18 -342", "cor": "pele", "traco": true},
+  {"d": "M -36 -316 C -20 -334 -6 -332 6 -326 C 18 -332 28 -332 36 -318 C 50 -286 46 -232 42 -178 C 18 -164 -28 -164 -48 -178 C -54 -232 -52 -288 -36 -316 Z", "cor": "blusa", "traco": true, "volume": [7, -2]},
+  {"d": "M -46 -188 C -20 -176 18 -176 40 -188", "traco": 3},
+  {"d": "M -2 -222 L 40 -222 L 42 -192 L -8 -192 Z", "cor": "bolso", "traco": 3.5},
+  {"d": "M -8 -326 Q 10 -306 26 -324", "traco": 4},
+  {"d": "M 6 -314 L 6 -280", "traco": 2.5},
+  {"segurado": true, "em": [60, -205], "escala": 0.7},
+  {"parte": "braco_perto", "osso": {"de": [-26, -304], "comp": [60, 56], "juntas": ["ombro_e", "cotovelo_e"], "ponta": "maos/aberta"}, "membro": 26, "cor": "blusa"},
+  {"peca": "personagens/bia_cabeca_34", "em": [2, -398], "junta": "cabeca"}
+ ]}

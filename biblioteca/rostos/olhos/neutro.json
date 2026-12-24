@@ -1,0 +1,8 @@
+{"nome": "olhos neutro", "tipo": "rosto", "descricao": "olhos: neutro", "ancora": [0, 0], "itens": [
+  {"elipse": [-24, 0, 16, 19], "cor": "#FFFFFF", "traco": 4},
+  {"elipse": [-23, 0, 9.5, 10.5], "cor": "tinta"},
+  {"elipse": [-19.5, -4, 3.6, 3.6], "cor": "#FFFFFF"},
+  {"elipse": [24, 0, 16, 19], "cor": "#FFFFFF", "traco": 4},
+  {"elipse": [23, 0, 9.5, 10.5], "cor": "tinta"},
+  {"elipse": [26.5, -4, 3.6, 3.6], "cor": "#FFFFFF"}
+ ]}

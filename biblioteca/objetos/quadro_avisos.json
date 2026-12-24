@@ -1,0 +1,8 @@
+{"nome": "Quadro de avisos", "tipo": "objeto", "descricao": "Mural laranja com dois papéis. Âncora na base.", "ancora": [98, 470],
+ "itens": [
+  {"ret": [34, 300, 128, 170, 8], "cor": "#DB775A", "traco": true},
+  {"ret": [52, 320, 56, 70, 3], "cor": "papel", "traco": 3},
+  {"ret": [98, 366, 48, 62, 3], "cor": "#EEC78A", "traco": 3},
+  {"d": "M 60 336 L 98 336", "traco": 3, "repete": [3, 0, 14]},
+  {"elipse": [80, 316, 6, 6], "cor": "vermelho", "traco": 3}
+ ]}

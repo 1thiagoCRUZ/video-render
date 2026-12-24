@@ -1,0 +1,6 @@
+{"nome": "bia_rig_34", "tipo": "personagem", "descricao": "Bia articulada, três quartos para a direita (espelhar para a esquerda). Origem nos pés.", "ancora": [0, 0], "cores": {"pele": "#C98E66", "cabelo": "#2A1A2E", "blusa": "#D9A033", "punho": "#B07E22", "calca": "#33415C", "bolso": "#C38E28"}, "itens": [
+  {"elipse": [4, 2, 86, 15], "cor": "#000000", "alfa": 0.22},
+  {"parte": "perna_longe", "osso": {"de": [14, -182], "comp": [86, 82], "juntas": ["quadril_d", "joelho_d"], "ponta": "maos/tenis_lado"}, "membro": 27, "cor": "calca"},
+  {"parte": "perna_perto", "osso": {"de": [-16, -182], "comp": [86, 82], "juntas": ["quadril_e", "joelho_e"], "ponta": "maos/tenis_lado"}, "membro": 31, "cor": "calca"},
+  {"peca": "personagens/bia_tronco_34", "em": [0, -178], "junta": "tronco"}
+ ]}

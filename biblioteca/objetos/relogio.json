@@ -1,0 +1,12 @@
+{"nome": "relogio", "tipo": "objeto", "descricao": "Relógio de parede marcando 2h, ponteiro de segundos girando.", "ancora": [0, 0], "itens": [
+  {"elipse": [0, 0, 110, 110], "cor": "#D6453D", "traco": true},
+  {"elipse": [0, 0, 90, 90], "cor": "papel", "traco": true},
+  {"elipse": [0, -74, 4, 4], "cor": "tinta"},
+  {"elipse": [74, 0, 4, 4], "cor": "tinta"},
+  {"elipse": [0, 74, 4, 4], "cor": "tinta"},
+  {"elipse": [-74, 0, 4, 4], "cor": "tinta"},
+  {"d": "M 0 0 L 0 -66", "traco": 7},
+  {"d": "M 0 0 L 40 -23", "traco": 10},
+  {"peca": "objetos/ponteiro", "em": [0, 0], "gira_s": -220},
+  {"elipse": [0, 0, 9, 9], "cor": "tinta"}
+ ]}

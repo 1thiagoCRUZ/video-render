@@ -1,0 +1,5 @@
+{"nome": "tenis_lado", "tipo": "personagem", "descricao": "Tênis de lado, bico para a direita.", "ancora": [0, 0], "cores": {"pele": "#C98E66", "cabelo": "#2A1A2E", "blusa": "#D9A033", "punho": "#B07E22", "calca": "#33415C", "bolso": "#C38E28"}, "itens": [
+  {"d": "M -15 -2 C -22 12 -18 22 -6 22 L 28 22 C 40 20 38 6 22 4 C 12 2 10 -4 8 -6 Z", "cor": "sapato_claro", "traco": true, "volume": [3, -3]},
+  {"d": "M -16 15 L 34 15", "traco": 2.5},
+  {"d": "M 10 6 L 18 0", "traco": 2.5}
+ ]}

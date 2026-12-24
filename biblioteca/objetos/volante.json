@@ -1,0 +1,5 @@
+{"nome": "volante", "tipo": "objeto", "descricao": "Volante. Âncora no centro.", "ancora": [0, 0], "itens": [
+  {"d": "M -74 0 C -74 -44 74 -44 74 0 C 74 44 -74 44 -74 0 Z", "traco": 20, "contorno": "#17181F"},
+  {"d": "M -68 0 L 68 0", "contorno": "#17181F", "traco": 13},
+  {"elipse": [0, 4, 22, 16], "cor": "#3A3F4C", "traco": true}
+ ]}

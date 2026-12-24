@@ -1,0 +1,6 @@
+{"nome": "ondas_vibracao", "tipo": "objeto", "descricao": "Arcos de vibração em volta de algo.", "ancora": [0, 0], "itens": [
+  {"d": "M -88 -86 Q -112 -52 -88 -18", "contorno": "#FBD23A", "traco": 6},
+  {"d": "M -114 -100 Q -150 -52 -114 -4", "contorno": "#FBD23A", "traco": 5},
+  {"d": "M 88 -86 Q 112 -52 88 -18", "contorno": "#FBD23A", "traco": 6},
+  {"d": "M 114 -100 Q 150 -52 114 -4", "contorno": "#FBD23A", "traco": 5}
+ ]}

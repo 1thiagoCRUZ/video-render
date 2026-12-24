@@ -1,0 +1,11 @@
+{"nome": "Lua cheia", "tipo": "objeto", "descricao": "Lua grande com halo e crateras. Âncora no centro.", "ancora": [330, 410],
+ "itens": [
+  {"luz": [330, 410, 320, 320], "cor": "#F3E0C9", "alfa": 0.34},
+  {"elipse": [330, 410, 196, 196], "cor": "#FDECD0"},
+  {"elipse": [420, 330, 26, 26], "cor": "#F1DAB6"},
+  {"elipse": [446, 440, 26, 26], "cor": "#F1DAB6"},
+  {"elipse": [250, 300, 26, 26], "cor": "#F1DAB6"},
+  {"elipse": [300, 240, 26, 26], "cor": "#F1DAB6"},
+  {"elipse": [214, 452, 26, 26], "cor": "#F1DAB6"},
+  {"elipse": [392, 392, 46, 46], "cor": "#F1DAB6"}
+ ]}

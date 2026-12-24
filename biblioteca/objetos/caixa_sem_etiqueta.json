@@ -1,0 +1,5 @@
+{"nome": "caixa_sem_etiqueta", "tipo": "objeto", "descricao": "Pacote sem etiqueta, mais escuro. Âncora na base.", "ancora": [0, 0], "itens": [
+  {"ret": [-60, -90, 120, 90, 6], "cor": "#8A5C3C", "volume": [5, -2], "traco": true},
+  {"ret": [-12, -90, 24, 90, 0], "cor": "#D9B27A"},
+  {"d": "M -60 -68 L 60 -68", "traco": 3}
+ ]}

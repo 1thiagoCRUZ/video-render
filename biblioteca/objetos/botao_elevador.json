@@ -1,0 +1,5 @@
+{"nome": "Botão do elevador", "tipo": "objeto", "descricao": "Botão de chamada aceso.", "ancora": [303, 564],
+ "itens": [
+  {"ret": [292, 540, 22, 48, 5], "cor": "#D9DEE2", "traco": 4},
+  {"elipse": [303, 555, 5, 5], "cor": "#F94B3C"}
+ ]}

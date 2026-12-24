@@ -1,0 +1,6 @@
+{"nome": "rota_1", "tipo": "objeto", "descricao": "Rota original.", "ancora": [0, 0], "itens": [
+  {"d": "M -90 92 L -84 44 L -42 40 L -46 -36 L 68 -40", "contorno": "#F94B3C", "traco": 9},
+  {"elipse": [68, -40, 15, 15], "cor": "#F94B3C", "traco": true},
+  {"elipse": [68, -40, 5, 5], "cor": "#FFFFFF"},
+  {"d": "M -100 76 L -86 50 L -72 78 L -86 70 Z", "cor": "#FBD23A", "traco": 3}
+ ]}

@@ -1,0 +1,11 @@
+{"nome": "frente_van", "tipo": "cenario", "descricao": "Para-brisa visto de fora, à noite.", "itens": [
+  {"ret": [0, 0, 576, 1024, 0], "cor": "#181238"},
+  {"peca": "cenarios/ceu_estrelado"},
+  {"ret": [30, 150, 516, 560, 60], "cor": "#1B1726", "traco": true},
+  {"ret": [58, 184, 460, 500, 40], "cor": "#2F2752", "volume": [0, 6], "traco": true},
+  {"ret": [58, 184, 460, 90, 40], "cor": "#3A3F4C"},
+  {"peca": "objetos/balanco", "em": [288, 226], "pose": "balanco"},
+  {"d": "M 90 250 L 190 250 L 110 620 L 76 620 Z", "cor": "#FFFFFF", "alfa": 0.07},
+  {"d": "M 40 220 L 6 260 L 6 340 L 40 330 Z", "cor": "#D8D4CC", "traco": true},
+  {"d": "M 536 220 L 570 260 L 570 340 L 536 330 Z", "cor": "#D8D4CC", "traco": true}
+ ]}

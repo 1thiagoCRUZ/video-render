@@ -1,0 +1,5 @@
+{"nome": "zzz", "tipo": "objeto", "descricao": "Letras de sono subindo.", "ancora": [0, 0], "itens": [
+  {"d": "M -10 -20 L 14 -20 L -10 4 L 14 4", "contorno": "#FBD23A", "traco": 6},
+  {"d": "M 26 -58 L 44 -58 L 26 -40 L 44 -40", "contorno": "#FBD23A", "traco": 5},
+  {"d": "M 4 -90 L 16 -90 L 4 -78 L 16 -78", "contorno": "#FBD23A", "traco": 4}
+ ]}

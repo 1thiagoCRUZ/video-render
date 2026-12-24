@@ -1,0 +1,8 @@
+{"nome": "pilha_caixas", "tipo": "objeto", "descricao": "Seis pacotes empilhados. Âncora na base.", "ancora": [0, 0], "itens": [
+  {"peca": "objetos/caixa", "em": [-124, 0]},
+  {"peca": "objetos/caixa", "em": [0, 0]},
+  {"peca": "objetos/caixa", "em": [124, 0]},
+  {"peca": "objetos/caixa", "em": [-62, -92]},
+  {"peca": "objetos/caixa", "em": [62, -92]},
+  {"peca": "objetos/caixa", "em": [0, -184]}
+ ]}

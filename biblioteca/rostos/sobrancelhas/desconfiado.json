@@ -1,0 +1,4 @@
+{"nome": "sobrancelhas desconfiado", "tipo": "rosto", "descricao": "sobrancelhas: desconfiado", "ancora": [0, 0], "itens": [
+  {"d": "M -40 2 L -11 5", "traco": 5},
+  {"d": "M 11 -8 Q 27 -20 41 -9", "traco": 5}
+ ]}

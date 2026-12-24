@@ -1,0 +1,6 @@
+{"nome": "Chão de terra", "tipo": "cenario", "descricao": "Chão iluminado da metade de baixo.",
+ "itens": [
+  {"ret": [0, 740, 576, 284], "degrade": [740, "#3C3352", 900, "#75604F"]},
+  {"d": "M 0 740 L 576 740", "traco": true},
+  {"luz": [320, 880, 420, 200], "cor": "#907275", "alfa": 0.35}
+ ]}

@@ -1,0 +1,9 @@
+{"estilo": "dia", "itens": [
+  {"peca": "cenarios/corredor_predio"},
+  {"peca": "objetos/quadro_avisos"},
+  {"peca": "objetos/elevador"},
+  {"peca": "objetos/olhos_no_escuro"},
+  {"peca": "objetos/botao_elevador"},
+  {"peca": "personagens/bia", "em": [178, 930], "expressao": "preocupado"},
+  {"peca": "objetos/cartao_contador"}
+ ]}

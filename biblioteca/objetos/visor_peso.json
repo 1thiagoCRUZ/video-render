@@ -1,0 +1,7 @@
+{"nome": "visor_peso", "tipo": "objeto", "descricao": "Painel da balança do compartimento (número vem da legenda).", "ancora": [0, 0], "itens": [
+  {"ret": [-150, -70, 300, 140, 16], "cor": "#3A3F4C", "traco": true},
+  {"ret": [-128, -50, 256, 100, 8], "cor": "#160B0D", "traco": true},
+  {"luz": [0, 0, 160, 80], "cor": "#F94B3C", "alfa": 0.28},
+  {"elipse": [-138, -58, 4, 4], "cor": "#FBD23A"},
+  {"elipse": [138, -58, 4, 4], "cor": "#FBD23A"}
+ ]}

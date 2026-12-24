@@ -1,0 +1,11 @@
+{"nome": "bia_cabeca_frente", "tipo": "personagem", "descricao": "Cabeça da Bia de frente; o rosto muda com a expressão.", "ancora": [0, -398], "cores": {"pele": "#C98E66", "cabelo": "#2A1A2E", "blusa": "#D9A033", "calca": "#33415C"}, "itens": [
+  {"parte": "cabelo_atras", "d": "M -78 -410 C -84 -520 84 -520 78 -410 C 80 -370 90 -350 74 -332 C 40 -348 -40 -348 -74 -332 C -90 -350 -80 -370 -78 -410 Z", "cor": "cabelo", "traco": true, "volume": [6, -3]},
+  {"parte": "cabeca", "elipse": [0, -398, 68, 66], "cor": "pele", "traco": true, "volume": [6, -3]},
+  {"parte": "franja", "d": "M -71 -398 C -82 -488 74 -500 72 -398 C 62 -430 40 -446 22 -446 C 4 -420 -40 -420 -71 -398 Z", "cor": "cabelo", "traco": true},
+  {"parte": "presilha", "elipse": [46, -454, 9, 9], "cor": "vermelho", "traco": 4},
+  {"peca": "rostos/sobrancelhas/{expressao}", "em": [0, -422], "escala": [1, 1]},
+  {"peca": "rostos/olhos/{expressao}", "em": [0, -392], "escala": [1, 1]},
+  {"peca": "rostos/boca/{expressao}", "em": [1, -354], "escala": [1, 1]},
+  {"parte": "bochecha", "elipse": [-48, -364, 11, 7], "cor": "vermelho", "alfa": 0.28},
+  {"parte": "bochecha", "elipse": [48, -364, 11, 7], "cor": "vermelho", "alfa": 0.28}
+ ]}

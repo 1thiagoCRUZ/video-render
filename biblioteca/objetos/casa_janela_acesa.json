@@ -1,0 +1,9 @@
+{"nome": "Casa com janela acesa", "tipo": "objeto", "descricao": "Casa escura com uma janela amarela. Âncora na base.", "ancora": [65, 778],
+ "itens": [
+  {"ret": [-10, 548, 150, 230], "cor": "#211A44", "traco": true},
+  {"d": "M -20 556 L 62 494 L 156 556 Z", "cor": "#181025", "traco": true},
+  {"luz": [64, 640, 130, 130], "cor": "#DA8E60", "alfa": 0.45},
+  {"ret": [34, 604, 60, 74, 4], "cor": "#F2B25C", "traco": true},
+  {"d": "M 64 604 L 64 678", "traco": true},
+  {"d": "M 34 640 L 94 640", "traco": true}
+ ]}

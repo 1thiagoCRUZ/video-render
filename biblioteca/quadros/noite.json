@@ -1,0 +1,14 @@
+{"estilo": "noite", "itens": [
+  {"peca": "cenarios/ceu_estrelado"},
+  {"peca": "objetos/lua"},
+  {"peca": "objetos/morros"},
+  {"peca": "objetos/caixa_dagua"},
+  {"peca": "objetos/vulto"},
+  {"peca": "objetos/casa_janela_acesa"},
+  {"peca": "cenarios/chao_estrada"},
+  {"peca": "objetos/cerca"},
+  {"peca": "objetos/feixe_lanterna"},
+  {"d": "M 236 946 L 326 948 L 192 1024 L 32 1024 Z", "cor": "#0B0620", "alfa": 0.55},
+  {"peca": "personagens/vigia", "em": [282, 952], "escala": 1.04},
+  {"peca": "objetos/brilho_lanterna"}
+ ]}

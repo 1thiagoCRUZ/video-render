@@ -1,0 +1,5 @@
+{"nome": "cheiro", "tipo": "objeto", "descricao": "Fios de cheiro subindo. Âncora na base.", "ancora": [0, 0], "itens": [
+  {"d": "M -40 0 C -70 -40 -10 -70 -40 -120 C -55 -145 -30 -160 -34 -176", "contorno": "#9DBB4E", "traco": 8},
+  {"d": "M 4 -10 C -26 -55 34 -85 4 -140 C -10 -170 16 -190 10 -214", "contorno": "#9DBB4E", "traco": 8},
+  {"d": "M 48 0 C 18 -35 78 -65 48 -112 C 34 -138 60 -150 54 -170", "contorno": "#9DBB4E", "traco": 8}
+ ]}

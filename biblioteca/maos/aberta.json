@@ -1,0 +1,7 @@
+{"nome": "aberta", "tipo": "personagem", "descricao": "Mão relaxada com polegar.", "ancora": [0, 0], "cores": {"pele": "#C98E66", "cabelo": "#2A1A2E", "blusa": "#D9A033", "punho": "#B07E22", "calca": "#33415C", "bolso": "#C38E28"}, "itens": [
+  {"d": "M -9 -2 C -16 8 -17 26 -8 31 C -2 36 8 36 13 28 C 17 20 14 6 9 -2 Z", "cor": "pele", "traco": true, "volume": [3, -1]},
+  {"d": "M 8 4 C 22 8 24 22 16 23 C 12 23 10 18 9 14", "cor": "pele", "traco": 4},
+  {"d": "M -3 24 L -4 33", "traco": 2.5},
+  {"d": "M 4 24 L 4 34", "traco": 2.5},
+  {"d": "M -12 -3 L 12 -3", "membro": 10, "borda": 3, "cor": "punho"}
+ ]}

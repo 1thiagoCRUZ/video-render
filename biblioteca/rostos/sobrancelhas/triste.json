@@ -1,0 +1,4 @@
+{"nome": "sobrancelhas triste", "tipo": "rosto", "descricao": "sobrancelhas: triste", "ancora": [0, 0], "itens": [
+  {"d": "M -40 6 Q -28 -2 -12 -12", "traco": 5},
+  {"d": "M 12 -12 Q 28 -2 40 6", "traco": 5}
+ ]}

@@ -1,0 +1,6 @@
+{"nome": "fechada", "tipo": "personagem", "descricao": "Mão fechada.", "ancora": [0, 0], "cores": {"pele": "#C98E66", "cabelo": "#2A1A2E", "blusa": "#D9A033", "punho": "#B07E22", "calca": "#33415C", "bolso": "#C38E28"}, "itens": [
+  {"elipse": [0, 13, 14, 15], "cor": "pele", "traco": true, "volume": [3, -1]},
+  {"d": "M -6 18 Q 2 22 10 18", "traco": 2.5},
+  {"d": "M 9 4 Q 18 10 10 15", "traco": 3},
+  {"d": "M -12 -3 L 12 -3", "membro": 10, "borda": 3, "cor": "punho"}
+ ]}

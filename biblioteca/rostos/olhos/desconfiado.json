@@ -1,0 +1,8 @@
+{"nome": "olhos desconfiado", "tipo": "rosto", "descricao": "olhos: desconfiado", "ancora": [0, 0], "itens": [
+  {"d": "M -41 -4 L -7 -4 C -7 24 -41 24 -41 -4 Z", "cor": "#FFFFFF", "traco": 4},
+  {"elipse": [-17, 6, 7.5, 8], "cor": "tinta"},
+  {"elipse": [-14, 3, 2.6, 2.6], "cor": "#FFFFFF"},
+  {"d": "M 7 -4 L 41 -4 C 41 24 7 24 7 -4 Z", "cor": "#FFFFFF", "traco": 4},
+  {"elipse": [31, 6, 7.5, 8], "cor": "tinta"},
+  {"elipse": [34, 3, 2.6, 2.6], "cor": "#FFFFFF"}
+ ]}

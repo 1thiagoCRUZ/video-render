@@ -1,0 +1,4 @@
+{"nome": "clarao", "tipo": "objeto", "descricao": "Clarão de estouro.", "ancora": [0, 0], "itens": [
+  {"luz": [0, 0, 260, 260], "cor": "#FFF6D8", "alfa": 0.95},
+  {"d": "M 0 -130 L 22 -40 L 110 -80 L 52 -4 L 134 36 L 40 34 L 60 124 L 0 52 L -64 118 L -40 32 L -132 40 L -54 -6 L -108 -84 L -24 -40 Z", "alfa": 0.85, "cor": "#FFF1C2"}
+ ]}

@@ -1,0 +1,12 @@
+{"nome": "Elevador entreaberto", "tipo": "objeto", "descricao": "Portas de metal entreabertas, visor vermelho com seta. Âncora na base.", "ancora": [437, 788],
+ "itens": [
+  {"ret": [324, 300, 226, 488, 6], "cor": "#8B939C", "traco": true},
+  {"ret": [342, 340, 190, 446], "cor": "#0D0B14"},
+  {"ret": [342, 340, 62, 446], "cor": "#AEB6BE", "traco": true},
+  {"ret": [474, 340, 58, 446], "cor": "#AEB6BE", "traco": true},
+  {"d": "M 356 358 L 356 768", "traco": 4, "contorno": "#D9DEE2"},
+  {"d": "M 518 358 L 518 768", "traco": 4, "contorno": "#7C848D"},
+  {"ret": [396, 254, 82, 36, 6], "cor": "#1B1F27", "traco": 4},
+  {"luz": [437, 272, 80, 46], "cor": "#F94B3C", "alfa": 0.35},
+  {"d": "M 404 282 L 412 262 L 420 282 Z", "cor": "#F94B3C"}
+ ]}

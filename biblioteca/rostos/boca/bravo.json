@@ -1,0 +1,4 @@
+{"nome": "boca bravo", "tipo": "rosto", "descricao": "boca: bravo", "ancora": [0, 0], "itens": [
+  {"d": "M -19 9 C -16 -9 16 -9 19 9 Z", "cor": "#FFFFFF", "traco": 4},
+  {"d": "M -16 3 L 16 3", "traco": 2.5}
+ ]}

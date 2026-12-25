@@ -13,6 +13,8 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: write
+    outputs:
+      url: ${{ steps.rel.outputs.url }}
     steps:
       - uses: actions/checkout@v4
       - name: Dependencias
@@ -61,12 +63,43 @@ jobs:
         run: |
           gh release create "video-${{ inputs.job }}" "out/${{ inputs.job }}.mp4" --title "Video ${{ inputs.job }}" --notes "gerado automaticamente"
           echo "url=https://github.com/${{ github.repository }}/releases/download/video-${{ inputs.job }}/${{ inputs.job }}.mp4" >> "$GITHUB_OUTPUT"
+
+  # o aviso fica fora do render: cada job roda em outra maquina, com outro IP,
+  # e "Re-run failed jobs" reenvia so o aviso, sem renderizar de novo
+  avisar:
+    needs: render
+    if: always()
+    runs-on: ubuntu-latest
+    outputs:
+      resultado: ${{ steps.envio.outcome }}
+    steps:
       - name: Avisar o n8n
-        if: always()
+        id: envio
+        continue-on-error: true
         env:
           N8N_WEBHOOK: ${{ secrets.N8N_WEBHOOK_URL }}
           N8N_TOKEN: ${{ secrets.N8N_TOKEN }}
+          RESULTADO: ${{ needs.render.result }}
+          URL_VIDEO: ${{ needs.render.outputs.url }}
+          PAGE_ID: ${{ inputs.page_id }}
         run: |
           if [ -z "$N8N_WEBHOOK" ]; then echo "sem webhook configurado, pulando"; exit 0; fi
-          curl -sS --connect-timeout 20 --retry 5 --retry-delay 30 -X POST "$N8N_WEBHOOK" -H "Content-Type: application/json" \
-            -d "{\"token\":\"$N8N_TOKEN\",\"page_id\":\"${{ inputs.page_id }}\",\"ok\":\"${{ job.status }}\",\"url\":\"${{ steps.rel.outputs.url }}\",\"run\":\"https://github.com/${{ github.repository }}/actions/runs/${{ github.run_id }}\"}"
+          curl -sS --connect-timeout 20 --retry 3 --retry-delay 30 -X POST "$N8N_WEBHOOK" -H "Content-Type: application/json" \
+            -d "{\"token\":\"$N8N_TOKEN\",\"page_id\":\"$PAGE_ID\",\"ok\":\"$RESULTADO\",\"url\":\"$URL_VIDEO\",\"run\":\"https://github.com/${{ github.repository }}/actions/runs/${{ github.run_id }}\"}"
+
+  avisar_de_novo:
+    needs: [render, avisar]
+    if: always() && needs.avisar.outputs.resultado == 'failure'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Avisar o n8n de outra maquina
+        env:
+          N8N_WEBHOOK: ${{ secrets.N8N_WEBHOOK_URL }}
+          N8N_TOKEN: ${{ secrets.N8N_TOKEN }}
+          RESULTADO: ${{ needs.render.result }}
+          URL_VIDEO: ${{ needs.render.outputs.url }}
+          PAGE_ID: ${{ inputs.page_id }}
+        run: |
+          if [ -z "$N8N_WEBHOOK" ]; then echo "sem webhook configurado, pulando"; exit 0; fi
+          curl -sS --connect-timeout 20 --retry 3 --retry-delay 30 -X POST "$N8N_WEBHOOK" -H "Content-Type: application/json" \
+            -d "{\"token\":\"$N8N_TOKEN\",\"page_id\":\"$PAGE_ID\",\"ok\":\"$RESULTADO\",\"url\":\"$URL_VIDEO\",\"run\":\"https://github.com/${{ github.repository }}/actions/runs/${{ github.run_id }}\"}"

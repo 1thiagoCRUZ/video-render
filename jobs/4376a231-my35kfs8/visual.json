@@ -1,0 +1,756 @@
+[
+ {
+  "estilo": "noite",
+  "camera": "aproxima",
+  "itens": [
+   {
+    "peca": "cenarios/rodovia"
+   },
+   {
+    "peca": "objetos/van",
+    "em": [
+     288,
+     940
+    ],
+    "vai": [
+     80,
+     0
+    ]
+   }
+  ]
+ },
+ {
+  "estilo": "noite",
+  "camera": "lado",
+  "itens": [
+   {
+    "peca": "cenarios/galpao"
+   },
+   {
+    "peca": "objetos/mesa",
+    "em": [
+     380,
+     940
+    ]
+   },
+   {
+    "peca": "objetos/prancheta_mao",
+    "em": [
+     380,
+     750
+    ]
+   },
+   {
+    "peca": "personagens/homem_rig_34",
+    "em": [
+     140,
+     950
+    ],
+    "pose": "desconfiado",
+    "expressao": "neutro",
+    "respira": true
+   }
+  ]
+ },
+ {
+  "estilo": "noite",
+  "camera": "lado",
+  "itens": [
+   {
+    "peca": "cenarios/galpao"
+   },
+   {
+    "peca": "objetos/prancheta_mao",
+    "em": [
+     380,
+     750
+    ]
+   },
+   {
+    "peca": "personagens/homem_rig_34",
+    "em": [
+     240,
+     950
+    ],
+    "pose": "parado_34",
+    "expressao": "desconfiado",
+    "respira": true
+   }
+  ]
+ },
+ {
+  "estilo": "noite",
+  "camera": "aproxima",
+  "itens": [
+   {
+    "peca": "cenarios/galpao",
+    "em": [
+     576,
+     0
+    ],
+    "espelhar": true
+   },
+   {
+    "peca": "objetos/pilha_caixas",
+    "em": [
+     196,
+     940
+    ],
+    "espelhar": true
+   },
+   {
+    "peca": "personagens/homem_rig_frente",
+    "em": [
+     288,
+     950
+    ],
+    "pose": "triste",
+    "expressao": "triste",
+    "respira": true,
+    "espelhar": true
+   }
+  ]
+ },
+ {
+  "estilo": "noite",
+  "camera": "lado",
+  "itens": [
+   {
+    "peca": "cenarios/rodovia"
+   },
+   {
+    "peca": "personagens/homem_rig_34",
+    "em": [
+     200,
+     950
+    ],
+    "pose": "andar",
+    "expressao": "triste",
+    "vai": [
+     50,
+     0
+    ]
+   }
+  ]
+ },
+ {
+  "estilo": "noite",
+  "camera": "lado",
+  "itens": [
+   {
+    "peca": "cenarios/cabine"
+   },
+   {
+    "peca": "objetos/rota_1",
+    "em": [
+     288,
+     500
+    ]
+   },
+   {
+    "peca": "personagens/homem_rig_34",
+    "em": [
+     288,
+     950
+    ],
+    "pose": "volante",
+    "expressao": "neutro",
+    "respira": true
+   }
+  ]
+ },
+ {
+  "estilo": "noite",
+  "camera": "aproxima",
+  "itens": [
+   {
+    "peca": "cenarios/cabine"
+   },
+   {
+    "peca": "objetos/caixa_sem_etiqueta",
+    "em": [
+     400,
+     850
+    ]
+   },
+   {
+    "peca": "personagens/homem_rig_34",
+    "em": [
+     150,
+     950
+    ],
+    "pose": "parado_34",
+    "expressao": "desconfiado",
+    "respira": true
+   }
+  ]
+ },
+ {
+  "estilo": "noite",
+  "camera": "treme",
+  "itens": [
+   {
+    "peca": "cenarios/cabine",
+    "em": [
+     576,
+     0
+    ],
+    "espelhar": true
+   },
+   {
+    "peca": "objetos/caixa_sem_etiqueta",
+    "em": [
+     176,
+     850
+    ],
+    "espelhar": true
+   },
+   {
+    "peca": "objetos/ondas_vibracao",
+    "em": [
+     176,
+     800
+    ],
+    "espelhar": true
+   }
+  ]
+ },
+ {
+  "estilo": "noite",
+  "camera": "aproxima",
+  "itens": [
+   {
+    "peca": "cenarios/cabine",
+    "em": [
+     576,
+     0
+    ],
+    "espelhar": true
+   },
+   {
+    "peca": "objetos/caixa_sem_etiqueta",
+    "em": [
+     176,
+     850
+    ],
+    "espelhar": true
+   },
+   {
+    "peca": "personagens/homem_rig_frente",
+    "em": [
+     406,
+     950
+    ],
+    "escala": 1,
+    "expressao": "desconfiado",
+    "pose": "parado",
+    "espelhar": true
+   }
+  ]
+ },
+ {
+  "estilo": "noite",
+  "camera": "lado",
+  "itens": [
+   {
+    "peca": "cenarios/carroceria"
+   },
+   {
+    "peca": "objetos/caixa_sem_etiqueta",
+    "em": [
+     400,
+     940
+    ]
+   },
+   {
+    "peca": "personagens/homem_rig_34",
+    "em": [
+     150,
+     950
+    ],
+    "pose": "arremessar",
+    "expressao": "bravo"
+   }
+  ]
+ },
+ {
+  "estilo": "noite",
+  "camera": "lado",
+  "itens": [
+   {
+    "peca": "cenarios/cabine"
+   },
+   {
+    "peca": "personagens/homem_rig_34",
+    "em": [
+     288,
+     950
+    ],
+    "pose": "volante",
+    "expressao": "neutro",
+    "respira": true
+   }
+  ]
+ },
+ {
+  "estilo": "noite",
+  "camera": "afasta",
+  "itens": [
+   {
+    "peca": "cenarios/rua_deserta"
+   },
+   {
+    "peca": "objetos/van_andando",
+    "em": [
+     288,
+     940
+    ],
+    "vai": [
+     100,
+     0
+    ]
+   }
+  ]
+ },
+ {
+  "estilo": "noite",
+  "camera": "lado",
+  "itens": [
+   {
+    "peca": "cenarios/rua_deserta"
+   },
+   {
+    "peca": "personagens/homem_rig_34",
+    "em": [
+     200,
+     950
+    ],
+    "pose": "parado_34",
+    "expressao": "neutro",
+    "respira": true
+   }
+  ]
+ },
+ {
+  "estilo": "noite",
+  "camera": "aproxima",
+  "itens": [
+   {
+    "peca": "cenarios/cabine"
+   },
+   {
+    "peca": "objetos/gps",
+    "em": [
+     288,
+     700
+    ]
+   },
+   {
+    "peca": "objetos/visor_peso",
+    "em": [
+     288,
+     850
+    ]
+   }
+  ]
+ },
+ {
+  "estilo": "noite",
+  "camera": "lado",
+  "itens": [
+   {
+    "peca": "cenarios/cabine"
+   },
+   {
+    "peca": "objetos/rota_1",
+    "em": [
+     288,
+     650
+    ]
+   },
+   {
+    "peca": "personagens/homem_rig_34",
+    "em": [
+     288,
+     950
+    ],
+    "pose": "volante",
+    "expressao": "assustado",
+    "respira": true
+   }
+  ]
+ },
+ {
+  "estilo": "noite",
+  "camera": "aproxima",
+  "itens": [
+   {
+    "peca": "cenarios/viaduto"
+   },
+   {
+    "peca": "personagens/homem_rig_frente",
+    "em": [
+     288,
+     950
+    ],
+    "pose": "parado",
+    "expressao": "assustado",
+    "respira": true
+   }
+  ]
+ },
+ {
+  "estilo": "noite",
+  "camera": "lado",
+  "itens": [
+   {
+    "peca": "cenarios/fachada_casa"
+   },
+   {
+    "peca": "personagens/homem_rig_34",
+    "em": [
+     200,
+     950
+    ],
+    "pose": "parado_34",
+    "expressao": "desconfiado",
+    "respira": true
+   }
+  ]
+ },
+ {
+  "estilo": "noite",
+  "camera": "aproxima",
+  "itens": [
+   {
+    "peca": "cenarios/janela"
+   },
+   {
+    "peca": "objetos/casa_janela_acesa",
+    "em": [
+     288,
+     700
+    ]
+   }
+  ]
+ },
+ {
+  "estilo": "noite",
+  "camera": "lado",
+  "itens": [
+   {
+    "peca": "cenarios/janela"
+   },
+   {
+    "peca": "personagens/homem_rig_34",
+    "em": [
+     150,
+     950
+    ],
+    "pose": "apontar",
+    "expressao": "desconfiado",
+    "respira": true
+   }
+  ]
+ },
+ {
+  "estilo": "noite",
+  "camera": "lado",
+  "itens": [
+   {
+    "peca": "cenarios/fachada_casa"
+   },
+   {
+    "peca": "objetos/caixa",
+    "em": [
+     350,
+     940
+    ]
+   },
+   {
+    "peca": "personagens/homem_rig_34",
+    "em": [
+     200,
+     950
+    ],
+    "pose": "andar",
+    "expressao": "assustado",
+    "vai": [
+     -80,
+     0
+    ]
+   }
+  ]
+ },
+ {
+  "estilo": "noite",
+  "camera": "treme",
+  "itens": [
+   {
+    "peca": "cenarios/rua_deserta"
+   },
+   {
+    "peca": "objetos/cheiro",
+    "em": [
+     300,
+     800
+    ]
+   },
+   {
+    "peca": "personagens/homem_rig_34",
+    "em": [
+     288,
+     950
+    ],
+    "pose": "correr",
+    "expressao": "assustado"
+   }
+  ]
+ },
+ {
+  "estilo": "noite",
+  "camera": "aproxima",
+  "itens": [
+   {
+    "peca": "cenarios/cabine"
+   },
+   {
+    "peca": "personagens/homem_rig_frente",
+    "em": [
+     288,
+     1300
+    ],
+    "escala": 2.0,
+    "pose": "susto",
+    "expressao": "assustado"
+   }
+  ]
+ },
+ {
+  "estilo": "noite",
+  "camera": "lado",
+  "itens": [
+   {
+    "peca": "cenarios/carroceria"
+   },
+   {
+    "peca": "objetos/caixa",
+    "em": [
+     300,
+     940
+    ]
+   },
+   {
+    "peca": "objetos/van",
+    "em": [
+     288,
+     940
+    ]
+   },
+   {
+    "peca": "personagens/homem_rig_34",
+    "em": [
+     150,
+     950
+    ],
+    "pose": "parado_34",
+    "expressao": "assustado",
+    "respira": true
+   }
+  ]
+ },
+ {
+  "estilo": "noite",
+  "camera": "aproxima",
+  "itens": [
+   {
+    "peca": "cenarios/carroceria"
+   },
+   {
+    "peca": "objetos/caixa_rompida",
+    "em": [
+     300,
+     940
+    ]
+   },
+   {
+    "peca": "personagens/homem_rig_frente",
+    "em": [
+     288,
+     950
+    ],
+    "pose": "susto",
+    "expressao": "assustado"
+   }
+  ]
+ },
+ {
+  "estilo": "noite",
+  "camera": "lado",
+  "itens": [
+   {
+    "peca": "cenarios/carroceria",
+    "em": [
+     576,
+     0
+    ],
+    "espelhar": true
+   },
+   {
+    "peca": "objetos/visor_peso",
+    "em": [
+     288,
+     700
+    ],
+    "espelhar": true
+   },
+   {
+    "peca": "personagens/homem_rig_34",
+    "em": [
+     376,
+     950
+    ],
+    "pose": "parado_34",
+    "expressao": "assustado",
+    "respira": true,
+    "espelhar": true
+   }
+  ]
+ },
+ {
+  "estilo": "noite",
+  "camera": "aproxima",
+  "itens": [
+   {
+    "peca": "cenarios/carroceria",
+    "em": [
+     576,
+     0
+    ],
+    "espelhar": true
+   },
+   {
+    "peca": "objetos/visor_peso",
+    "em": [
+     288,
+     700
+    ],
+    "espelhar": true
+   },
+   {
+    "peca": "objetos/contorno_corpo",
+    "em": [
+     288,
+     940
+    ],
+    "espelhar": true
+   }
+  ]
+ },
+ {
+  "estilo": "noite",
+  "camera": "treme",
+  "itens": [
+   {
+    "peca": "cenarios/carroceria"
+   },
+   {
+    "peca": "objetos/contorno_corpo",
+    "em": [
+     288,
+     940
+    ]
+   },
+   {
+    "peca": "personagens/homem_rig_frente",
+    "em": [
+     170,
+     950
+    ],
+    "escala": 1,
+    "pose": "susto",
+    "expressao": "assustado"
+   }
+  ],
+  "impacto": [
+   "PESO EXATO",
+   288,
+   300
+  ]
+ },
+ {
+  "estilo": "noite",
+  "camera": "lado",
+  "itens": [
+   {
+    "peca": "cenarios/cabine"
+   },
+   {
+    "peca": "objetos/rota_1",
+    "em": [
+     288,
+     600
+    ]
+   },
+   {
+    "peca": "personagens/homem_rig_34",
+    "em": [
+     288,
+     950
+    ],
+    "pose": "volante",
+    "expressao": "assustado",
+    "respira": true
+   }
+  ]
+ },
+ {
+  "estilo": "noite",
+  "camera": "aproxima",
+  "itens": [
+   {
+    "peca": "cenarios/cabine"
+   },
+   {
+    "peca": "personagens/homem_rig_frente",
+    "em": [
+     288,
+     950
+    ],
+    "pose": "parado",
+    "expressao": "assustado",
+    "respira": true
+   }
+  ]
+ },
+ {
+  "estilo": "noite",
+  "camera": "treme",
+  "itens": [
+   {
+    "peca": "cenarios/cabine",
+    "em": [
+     576,
+     0
+    ],
+    "espelhar": true
+   },
+   {
+    "peca": "personagens/homem_rig_frente",
+    "em": [
+     288,
+     1300
+    ],
+    "escala": 2.2,
+    "pose": "susto",
+    "expressao": "assustado",
+    "espelhar": true
+   }
+  ],
+  "impacto": [
+   "É VOCÊ?",
+   288,
+   300
+  ]
+ }
+]

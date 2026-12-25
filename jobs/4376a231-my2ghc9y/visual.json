@@ -1,0 +1,699 @@
+[
+ {
+  "estilo": "noite",
+  "camera": "aproxima",
+  "itens": [
+   {
+    "peca": "cenarios/corredor_predio"
+   },
+   {
+    "peca": "objetos/botao_elevador",
+    "em": [
+     288,
+     560
+    ],
+    "escala": 1.5
+   }
+  ]
+ },
+ {
+  "estilo": "noite",
+  "camera": "afasta",
+  "itens": [
+   {
+    "peca": "cenarios/corredor_predio"
+   },
+   {
+    "peca": "objetos/elevador",
+    "em": [
+     288,
+     700
+    ],
+    "escala": 1.0
+   }
+  ]
+ },
+ {
+  "estilo": "noite",
+  "camera": "lado",
+  "itens": [
+   {
+    "peca": "cenarios/corredor_predio"
+   },
+   {
+    "peca": "personagens/bia_rig_34",
+    "em": [
+     180,
+     960
+    ],
+    "escala": 1.1,
+    "expressao": "neutro",
+    "pose": "parado_34"
+   }
+  ]
+ },
+ {
+  "estilo": "noite",
+  "camera": "aproxima",
+  "itens": [
+   {
+    "peca": "cenarios/corredor_predio"
+   },
+   {
+    "peca": "personagens/bia_rig_frente",
+    "em": [
+     288,
+     1360
+    ],
+    "escala": 2.2,
+    "expressao": "neutro",
+    "pose": "parado"
+   }
+  ]
+ },
+ {
+  "estilo": "noite",
+  "camera": "lado",
+  "itens": [
+   {
+    "peca": "cenarios/corredor_predio"
+   },
+   {
+    "peca": "personagens/bia_rig_34",
+    "em": [
+     200,
+     960
+    ],
+    "escala": 1.1,
+    "expressao": "neutro",
+    "pose": "segurar_34",
+    "segura": "objetos/caderneta"
+   }
+  ]
+ },
+ {
+  "estilo": "noite",
+  "camera": "aproxima",
+  "itens": [
+   {
+    "peca": "cenarios/corredor_predio"
+   },
+   {
+    "peca": "objetos/prancheta",
+    "em": [
+     288,
+     560
+    ],
+    "escala": 1.5
+   },
+   {
+    "peca": "objetos/visto",
+    "em": [
+     288,
+     560
+    ],
+    "escala": 1.2,
+    "desde": 1.0
+   }
+  ]
+ },
+ {
+  "estilo": "noite",
+  "camera": "afasta",
+  "itens": [
+   {
+    "peca": "cenarios/corredor_predio"
+   },
+   {
+    "peca": "objetos/elevador",
+    "em": [
+     288,
+     700
+    ],
+    "escala": 1.0
+   },
+   {
+    "peca": "personagens/bia_rig_34",
+    "em": [
+     120,
+     960
+    ],
+    "escala": 1.0,
+    "expressao": "neutro",
+    "pose": "parado_34"
+   }
+  ]
+ },
+ {
+  "estilo": "noite",
+  "camera": "lado",
+  "itens": [
+   {
+    "peca": "cenarios/corredor_predio"
+   },
+   {
+    "peca": "objetos/relogio",
+    "em": [
+     288,
+     400
+    ],
+    "escala": 1.2
+   }
+  ]
+ },
+ {
+  "estilo": "noite",
+  "camera": "aproxima",
+  "itens": [
+   {
+    "peca": "cenarios/corredor_predio"
+   },
+   {
+    "peca": "objetos/elevador",
+    "em": [
+     288,
+     700
+    ],
+    "escala": 1.8
+   }
+  ]
+ },
+ {
+  "estilo": "noite",
+  "camera": "aproxima",
+  "itens": [
+   {
+    "peca": "cenarios/corredor_predio"
+   },
+   {
+    "peca": "objetos/botao_elevador",
+    "em": [
+     288,
+     560
+    ],
+    "escala": 2.0
+   }
+  ],
+  "cartao": [
+   "ANDAR",
+   "5"
+  ]
+ },
+ {
+  "estilo": "noite",
+  "camera": "lado",
+  "itens": [
+   {
+    "peca": "cenarios/corredor_predio"
+   },
+   {
+    "peca": "personagens/bia_rig_34",
+    "em": [
+     200,
+     960
+    ],
+    "escala": 1.1,
+    "expressao": "desconfiado",
+    "pose": "parado_34"
+   }
+  ]
+ },
+ {
+  "estilo": "noite",
+  "camera": "afasta",
+  "itens": [
+   {
+    "peca": "cenarios/corredor_predio"
+   },
+   {
+    "peca": "personagens/bia_rig_frente",
+    "em": [
+     288,
+     960
+    ],
+    "escala": 1.0,
+    "expressao": "neutro",
+    "pose": "parado"
+   }
+  ]
+ },
+ {
+  "estilo": "noite",
+  "camera": "aproxima",
+  "itens": [
+   {
+    "peca": "cenarios/corredor_predio"
+   },
+   {
+    "peca": "objetos/ondas_vibracao",
+    "em": [
+     288,
+     700
+    ],
+    "escala": 1.2
+   }
+  ]
+ },
+ {
+  "estilo": "noite",
+  "camera": "treme",
+  "itens": [
+   {
+    "peca": "cenarios/corredor_predio"
+   },
+   {
+    "peca": "objetos/elevador",
+    "em": [
+     288,
+     700
+    ],
+    "escala": 1.0
+   }
+  ]
+ },
+ {
+  "estilo": "noite",
+  "camera": "lado",
+  "itens": [
+   {
+    "peca": "cenarios/corredor_predio"
+   },
+   {
+    "peca": "personagens/bia_rig_34",
+    "em": [
+     60,
+     960
+    ],
+    "escala": 1.0,
+    "expressao": "desconfiado",
+    "pose": "andar",
+    "mov": [
+     {
+      "ini": 0,
+      "dur": 2.5,
+      "x": 200,
+      "curva": "linear"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "estilo": "noite",
+  "camera": "aproxima",
+  "itens": [
+   {
+    "peca": "cenarios/corredor_predio"
+   },
+   {
+    "peca": "personagens/bia_rig_34",
+    "em": [
+     288,
+     960
+    ],
+    "escala": 1.2,
+    "expressao": "desconfiado",
+    "pose": "apontar"
+   }
+  ]
+ },
+ {
+  "estilo": "noite",
+  "camera": "aproxima",
+  "itens": [
+   {
+    "peca": "cenarios/corredor_predio"
+   },
+   {
+    "peca": "objetos/olhos_no_escuro",
+    "em": [
+     288,
+     700
+    ],
+    "escala": 1.0
+   }
+  ]
+ },
+ {
+  "estilo": "noite",
+  "camera": "treme",
+  "itens": [
+   {
+    "peca": "cenarios/corredor_predio"
+   },
+   {
+    "peca": "personagens/bia_rig_frente",
+    "em": [
+     288,
+     1360
+    ],
+    "escala": 2.2,
+    "expressao": "assustado",
+    "pose": "susto"
+   }
+  ]
+ },
+ {
+  "estilo": "noite",
+  "camera": "afasta",
+  "itens": [
+   {
+    "peca": "cenarios/corredor_predio"
+   },
+   {
+    "peca": "objetos/cheiro",
+    "em": [
+     288,
+     700
+    ],
+    "escala": 1.5
+   }
+  ]
+ },
+ {
+  "estilo": "noite",
+  "camera": "lado",
+  "itens": [
+   {
+    "peca": "cenarios/corredor_predio"
+   },
+   {
+    "peca": "personagens/bia_rig_34",
+    "em": [
+     200,
+     960
+    ],
+    "escala": 1.1,
+    "expressao": "neutro",
+    "pose": "segurar_34",
+    "segura": "objetos/telefone"
+   }
+  ]
+ },
+ {
+  "estilo": "noite",
+  "camera": "aproxima",
+  "itens": [
+   {
+    "peca": "cenarios/corredor_predio"
+   },
+   {
+    "peca": "objetos/telefone",
+    "em": [
+     288,
+     560
+    ],
+    "escala": 1.8
+   }
+  ]
+ },
+ {
+  "estilo": "noite",
+  "camera": "aproxima",
+  "itens": [
+   {
+    "peca": "cenarios/corredor_predio"
+   },
+   {
+    "peca": "objetos/ondas_vibracao",
+    "em": [
+     288,
+     560
+    ],
+    "escala": 1.5
+   }
+  ]
+ },
+ {
+  "estilo": "noite",
+  "camera": "lado",
+  "itens": [
+   {
+    "peca": "cenarios/corredor_predio"
+   },
+   {
+    "peca": "personagens/bia_rig_34",
+    "em": [
+     200,
+     960
+    ],
+    "escala": 1.1,
+    "expressao": "bravo",
+    "pose": "parado_34"
+   }
+  ]
+ },
+ {
+  "estilo": "noite",
+  "camera": "lado",
+  "itens": [
+   {
+    "peca": "cenarios/corredor_predio"
+   },
+   {
+    "peca": "personagens/bia_rig_34",
+    "em": [
+     200,
+     960
+    ],
+    "escala": 1.1,
+    "expressao": "bravo",
+    "pose": "segurar_34",
+    "segura": "objetos/ferramenta_emergencia"
+   }
+  ]
+ },
+ {
+  "estilo": "noite",
+  "camera": "aproxima",
+  "itens": [
+   {
+    "peca": "cenarios/corredor_predio"
+   },
+   {
+    "peca": "objetos/elevador",
+    "em": [
+     288,
+     700
+    ],
+    "escala": 1.5
+   },
+   {
+    "peca": "objetos/ferramenta_emergencia",
+    "em": [
+     288,
+     600
+    ],
+    "escala": 1.2
+   }
+  ]
+ },
+ {
+  "estilo": "noite",
+  "camera": "aproxima",
+  "itens": [
+   {
+    "peca": "cenarios/corredor_predio"
+   },
+   {
+    "peca": "objetos/cracha",
+    "em": [
+     288,
+     800
+    ],
+    "escala": 1.5
+   }
+  ]
+ },
+ {
+  "estilo": "noite",
+  "camera": "afasta",
+  "itens": [
+   {
+    "peca": "cenarios/corredor_predio"
+   },
+   {
+    "peca": "objetos/cracha",
+    "em": [
+     200,
+     900
+    ],
+    "escala": 1.0
+   },
+   {
+    "peca": "objetos/cracha",
+    "em": [
+     350,
+     920
+    ],
+    "escala": 1.0
+   },
+   {
+    "peca": "objetos/cracha",
+    "em": [
+     288,
+     950
+    ],
+    "escala": 1.0
+   }
+  ]
+ },
+ {
+  "estilo": "noite",
+  "camera": "lado",
+  "itens": [
+   {
+    "peca": "cenarios/corredor_predio"
+   },
+   {
+    "peca": "personagens/bia_rig_34",
+    "em": [
+     200,
+     960
+    ],
+    "escala": 1.1,
+    "expressao": "assustado",
+    "pose": "triste"
+   }
+  ]
+ },
+ {
+  "estilo": "noite",
+  "camera": "aproxima",
+  "itens": [
+   {
+    "peca": "cenarios/corredor_predio"
+   },
+   {
+    "peca": "objetos/cracha",
+    "em": [
+     288,
+     700
+    ],
+    "escala": 2.0
+   }
+  ]
+ },
+ {
+  "estilo": "noite",
+  "camera": "lado",
+  "itens": [
+   {
+    "peca": "cenarios/corredor_predio"
+   },
+   {
+    "peca": "objetos/relogio",
+    "em": [
+     288,
+     400
+    ],
+    "escala": 1.2
+   }
+  ],
+  "cartao": [
+   "ANOS",
+   "1"
+  ]
+ },
+ {
+  "estilo": "noite",
+  "camera": "aproxima",
+  "itens": [
+   {
+    "peca": "cenarios/corredor_predio"
+   },
+   {
+    "peca": "objetos/cracha",
+    "em": [
+     288,
+     700
+    ],
+    "escala": 2.2
+   }
+  ],
+  "cartao": [
+   "DATA",
+   "HOJE"
+  ]
+ },
+ {
+  "estilo": "noite",
+  "camera": "treme",
+  "itens": [
+   {
+    "peca": "cenarios/corredor_predio"
+   },
+   {
+    "peca": "objetos/elevador",
+    "em": [
+     288,
+     700
+    ],
+    "escala": 1.0
+   }
+  ]
+ },
+ {
+  "estilo": "noite",
+  "camera": "aproxima",
+  "itens": [
+   {
+    "peca": "cenarios/corredor_predio"
+   },
+   {
+    "peca": "objetos/clarao",
+    "em": [
+     288,
+     700
+    ],
+    "escala": 1.5
+   }
+  ]
+ },
+ {
+  "estilo": "noite",
+  "camera": "aproxima",
+  "itens": [
+   {
+    "peca": "cenarios/corredor_predio"
+   },
+   {
+    "peca": "personagens/bia_rig_frente",
+    "em": [
+     288,
+     1360
+    ],
+    "escala": 2.2,
+    "expressao": "assustado",
+    "pose": "susto"
+   }
+  ],
+  "impacto": [
+   "FORÇAR?",
+   288,
+   900
+  ]
+ },
+ {
+  "estilo": "noite",
+  "camera": "afasta",
+  "itens": [
+   {
+    "peca": "cenarios/corredor_predio"
+   },
+   {
+    "peca": "objetos/olhos_no_escuro",
+    "em": [
+     288,
+     700
+    ],
+    "escala": 1.5
+   }
+  ],
+  "impacto": [
+   "ESPERAR?",
+   288,
+   900
+  ]
+ }
+]

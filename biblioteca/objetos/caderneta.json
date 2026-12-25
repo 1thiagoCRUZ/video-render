@@ -1,0 +1,64 @@
+{
+ "nome": "caderneta",
+ "tipo": "objeto",
+ "descricao": "Caderneta de capa preta com anotações de ocorrências",
+ "ancora": [
+  0,
+  0
+ ],
+ "cores": {
+  "capa": "#1C1C1C",
+  "folhas": "#F5F2EB",
+  "linhas": "#B0C4DE",
+  "detalhe": "#D4AF37"
+ },
+ "itens": [
+  {
+   "elipse": [
+    0,
+    0,
+    50,
+    10
+   ],
+   "cor": "#000000",
+   "alfa": 0.25
+  },
+  {
+   "ret": [
+    -40,
+    -65,
+    80,
+    60,
+    4
+   ],
+   "cor": "capa",
+   "traco": true
+  },
+  {
+   "d": "M -35 -60 L -35 -10",
+   "traco": 3,
+   "contorno": "detalhe"
+  },
+  {
+   "ret": [
+    -32,
+    -60,
+    72,
+    54,
+    3
+   ],
+   "cor": "folhas",
+   "traco": true
+  },
+  {
+   "d": "M -24 -48 L 24 -48 M -24 -36 L 24 -36 M -24 -24 L 10 -24",
+   "traco": 2,
+   "contorno": "linhas"
+  },
+  {
+   "d": "M 4 -52 C 8 -56 16 -48 12 -44 L 6 -38 L 14 -38",
+   "traco": 2,
+   "contorno": "detalhe"
+  }
+ ]
+}

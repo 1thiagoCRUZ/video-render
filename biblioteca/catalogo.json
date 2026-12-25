@@ -56,6 +56,10 @@
   "descricao": "Cadeira de madeira vista de três quartos. Base no chão."
  },
  {
+  "peca": "objetos/caderneta",
+  "descricao": "Caderneta de capa preta com anotações de ocorrências"
+ },
+ {
   "peca": "objetos/caixa",
   "descricao": "Pacote de papelão com etiqueta. Âncora na base."
  },
@@ -108,6 +112,10 @@
   "descricao": "Silhueta vermelha de um adulto deitada no piso."
  },
  {
+  "peca": "objetos/cracha",
+  "descricao": "Crachá de identificação de funcionário com foto e cordão"
+ },
+ {
   "peca": "objetos/elevador",
   "descricao": "Portas de metal entreabertas, visor vermelho com seta. Âncora na base."
  },
@@ -118,6 +126,10 @@
  {
   "peca": "objetos/feixe_lanterna",
   "descricao": "Cone de luz para a esquerda. Âncora na boca da lanterna."
+ },
+ {
+  "peca": "objetos/ferramenta_emergencia",
+  "descricao": "Chave ou alavanca de metal pesada para destrancar portas, com ponta curvada e cabo emborrachado."
  },
  {
   "peca": "objetos/fragmento",

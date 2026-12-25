@@ -1,0 +1,129 @@
+{
+ "nome": "cracha",
+ "tipo": "objeto",
+ "descricao": "Crachá de identificação de funcionário com foto e cordão",
+ "ancora": [
+  0,
+  0
+ ],
+ "cores": {
+  "cordao": "#4A6984",
+  "cracha_fundo": "#F4F1EA",
+  "capa": "#2E4057",
+  "foto_fundo": "#D0D7DE",
+  "foto_rosto": "#8C7B6C",
+  "detalhe": "#E63946"
+ },
+ "itens": [
+  {
+   "d": "M -35 -110 C -35 -140 -20 -150 0 -150 C 20 -150 35 -140 35 -110",
+   "traco": 5,
+   "cor": "cordao"
+  },
+  {
+   "ret": [
+    -40,
+    -115,
+    80,
+    115,
+    8
+   ],
+   "cor": "capa",
+   "traco": true
+  },
+  {
+   "ret": [
+    -33,
+    -100,
+    66,
+    95,
+    4
+   ],
+   "cor": "cracha_fundo",
+   "traco": true
+  },
+  {
+   "ret": [
+    -23,
+    -90,
+    46,
+    42,
+    3
+   ],
+   "cor": "foto_fundo",
+   "traco": true
+  },
+  {
+   "elipse": [
+    0,
+    -78,
+    12,
+    14
+   ],
+   "cor": "foto_rosto",
+   "traco": true
+  },
+  {
+   "elipse": [
+    0,
+    -56,
+    18,
+    10
+   ],
+   "cor": "capa",
+   "traco": true
+  },
+  {
+   "ret": [
+    -23,
+    -40,
+    46,
+    6,
+    2
+   ],
+   "cor": "detalhe"
+  },
+  {
+   "ret": [
+    -20,
+    -28,
+    30,
+    4,
+    1
+   ],
+   "cor": "cordao",
+   "alfa": 0.5
+  },
+  {
+   "ret": [
+    -20,
+    -18,
+    22,
+    4,
+    1
+   ],
+   "cor": "cordao",
+   "alfa": 0.5
+  },
+  {
+   "ret": [
+    -6,
+    -118,
+    12,
+    10,
+    2
+   ],
+   "cor": "foto_fundo",
+   "traco": true
+  },
+  {
+   "elipse": [
+    0,
+    -113,
+    3,
+    3
+   ],
+   "cor": "capa"
+  }
+ ]
+}

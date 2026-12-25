@@ -1,0 +1,70 @@
+{
+ "nome": "ferramenta_emergencia",
+ "tipo": "objeto",
+ "descricao": "Chave ou alavanca de metal pesada para destrancar portas, com ponta curvada e cabo emborrachado.",
+ "ancora": [
+  0,
+  0
+ ],
+ "cores": {
+  "metal": "#8C96A0",
+  "metal_escuro": "#5A646E",
+  "cabo": "#3C4146"
+ },
+ "itens": [
+  {
+   "elipse": [
+    0,
+    0,
+    30,
+    8
+   ],
+   "cor": "#000000",
+   "alfa": 0.25
+  },
+  {
+   "ret": [
+    -12,
+    -130,
+    24,
+    70,
+    10
+   ],
+   "cor": "cabo",
+   "traco": true
+  },
+  {
+   "d": "M -12 -90 L 12 -90 L 12 -75 L -12 -75 Z",
+   "cor": "metal_escuro",
+   "traco": true
+  },
+  {
+   "d": "M -10 -130 L 10 -130 L 10 -20 L -10 -20 Z",
+   "cor": "metal",
+   "volume": [
+    4,
+    -2
+   ],
+   "traco": true
+  },
+  {
+   "d": "M -10 -20 C -10 20 -20 50 -45 80 C -55 92 -40 105 -28 95 C -5 70 10 35 10 -20 Z",
+   "cor": "metal",
+   "volume": [
+    4,
+    -2
+   ],
+   "traco": true
+  },
+  {
+   "d": "M -45 80 L -35 88 L -48 91 Z",
+   "cor": "metal_escuro",
+   "traco": true
+  },
+  {
+   "d": "M -3 -115 L 3 -115 L 3 -40 L -3 -40 Z",
+   "cor": "metal_escuro",
+   "alfa": 0.4
+  }
+ ]
+}

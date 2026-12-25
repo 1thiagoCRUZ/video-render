@@ -1,0 +1,12 @@
+{"nome": "cama", "tipo": "objeto", "descricao": "Cama de solteiro com travesseiro e cobertor. Base no chão.", "ancora": [0, 0], "itens": [
+  {"elipse": [0, 0, 300, 27.0], "cor": "#000000", "alfa": 0.22},
+  {"ret": [-290, -250, 44, 250, 10], "cor": "#6E4A30", "volume": [5, -2], "traco": true},
+  {"ret": [248, -160, 40, 160, 10], "cor": "#6E4A30", "volume": [5, -2], "traco": true},
+  {"ret": [-250, -92, 500, 44, 6], "cor": "#8A5C3C", "traco": true},
+  {"ret": [-252, -150, 502, 62, 18], "cor": "#E8E6E1", "volume": [4, -4], "traco": true},
+  {"d": "M -224 -150 C -230 -212 -110 -212 -112 -150 Z", "volume": [4, -4], "cor": "#FFFFFF", "traco": true},
+  {"d": "M -112 -164 C -30 -182 120 -156 250 -170 L 250 -62 C 130 -50 -20 -68 -112 -60 Z", "volume": [5, -4], "cor": "#4F6FA8", "traco": true},
+  {"d": "M -112 -164 L -78 -168 L -78 -62 L -112 -60 Z", "cor": "#DCE4F2", "traco": true},
+  {"d": "M 10 -138 Q 70 -122 130 -140", "traco": 3},
+  {"d": "M 60 -100 Q 130 -84 200 -102", "traco": 3}
+ ]}

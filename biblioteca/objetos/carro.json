@@ -1,0 +1,15 @@
+{"nome": "carro", "tipo": "objeto", "descricao": "Carro de passeio visto de lado, frente para a direita. Base no chão.", "ancora": [0, 0], "itens": [
+  {"elipse": [0, 0, 250, 22.5], "cor": "#000000", "alfa": 0.22},
+  {"d": "M -236 -62 L -232 -128 Q -228 -146 -206 -150 L -150 -158 L -96 -236 Q -86 -252 -66 -252 L 66 -252 Q 88 -252 102 -236 L 162 -164 L 214 -150 Q 238 -142 238 -120 L 238 -62 Q 238 -48 222 -48 L -220 -48 Q -236 -48 -236 -62 Z", "volume": [6, -4], "cor": "#B0483C", "traco": true},
+  {"d": "M -126 -164 L -82 -230 Q -76 -236 -68 -236 L -12 -236 L -12 -164 Z", "cor": "#243447", "traco": true},
+  {"d": "M 6 -236 L 62 -236 Q 76 -236 84 -228 L 136 -164 L 6 -164 Z", "cor": "#243447", "traco": true},
+  {"d": "M -108 -176 L -70 -228", "contorno": "#8FB4D0", "traco": 5},
+  {"d": "M -2 -156 L -2 -60", "traco": 3.5},
+  {"ret": [-46, -138, 30, 9, 4], "cor": "#D9DEE2", "traco": true},
+  {"ret": [216, -126, 20, 24, 6], "cor": "#FBD23A", "traco": true},
+  {"ret": [-238, -124, 14, 30, 4], "cor": "#D6453D", "traco": true},
+  {"ret": [-244, -72, 44, 22, 8], "cor": "#3A3F4C", "traco": true},
+  {"ret": [206, -72, 42, 22, 8], "cor": "#3A3F4C", "traco": true},
+  {"peca": "objetos/roda", "em": [-144, -46], "escala": 1.08},
+  {"peca": "objetos/roda", "em": [146, -46], "escala": 1.08}
+ ]}

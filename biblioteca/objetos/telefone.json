@@ -1,0 +1,10 @@
+{"nome": "telefone", "tipo": "objeto", "descricao": "Celular com a tela acesa. Base embaixo do aparelho.", "ancora": [0, 0], "itens": [
+  {"luz": [0, -62, 90, 100], "cor": "#7FD0FF", "alfa": 0.28},
+  {"ret": [-34, -124, 68, 124, 14], "cor": "#1B1F27", "volume": [3, -2], "traco": true},
+  {"ret": [-26, -108, 52, 92, 6], "cor": "#7FD0FF"},
+  {"ret": [-12, -118, 24, 6, 3], "cor": "#3A3F4C"},
+  {"ret": [-19, -96, 38, 16, 5], "cor": "#FFFFFF"},
+  {"ret": [-19, -74, 28, 12, 5], "cor": "#2E8B4E"},
+  {"ret": [-10, -56, 29, 12, 5], "cor": "#FFFFFF"},
+  {"elipse": [0, -9, 5, 5], "cor": "#3A3F4C"}
+ ]}

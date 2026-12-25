@@ -1,0 +1,9 @@
+{"nome": "mesa", "tipo": "objeto", "descricao": "Mesa de madeira. Base no chão.", "ancora": [0, 0], "itens": [
+  {"elipse": [0, 0, 200, 18.0], "cor": "#000000", "alfa": 0.22},
+  {"ret": [-150, -190, 26, 190, 5], "cor": "#6E4A30", "traco": true},
+  {"ret": [124, -190, 26, 190, 5], "cor": "#6E4A30", "traco": true},
+  {"ret": [-182, -196, 30, 196, 5], "cor": "#8A5C3C", "volume": [4, -2], "traco": true},
+  {"ret": [152, -196, 30, 196, 5], "cor": "#8A5C3C", "volume": [4, -2], "traco": true},
+  {"ret": [-182, -200, 364, 36, 4], "cor": "#8A5C3C", "traco": true},
+  {"ret": [-205, -226, 410, 34, 10], "cor": "#A8744A", "volume": [4, -4], "traco": true}
+ ]}

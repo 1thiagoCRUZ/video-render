@@ -52,6 +52,10 @@
   "descricao": "Halo na boca da lanterna."
  },
  {
+  "peca": "objetos/cadeira",
+  "descricao": "Cadeira de madeira vista de três quartos. Base no chão."
+ },
+ {
   "peca": "objetos/caixa",
   "descricao": "Pacote de papelão com etiqueta. Âncora na base."
  },
@@ -68,8 +72,16 @@
   "descricao": "Pacote sem etiqueta, mais escuro. Âncora na base."
  },
  {
+  "peca": "objetos/cama",
+  "descricao": "Cama de solteiro com travesseiro e cobertor. Base no chão."
+ },
+ {
   "peca": "objetos/capo",
   "descricao": "Frente da van: capô, grade e faróis, desenhada por cima do motorista."
+ },
+ {
+  "peca": "objetos/carro",
+  "descricao": "Carro de passeio visto de lado, frente para a direita. Base no chão."
  },
  {
   "peca": "objetos/cartao_contador",
@@ -113,7 +125,7 @@
  },
  {
   "peca": "objetos/geladeira",
-  "descricao": "Geladeira velha com a porta amassada e ferrugem. Âncora na base."
+  "descricao": "Geladeira velha de duas portas, amassada e com ferrugem. Base no chão."
  },
  {
   "peca": "objetos/girando",
@@ -138,6 +150,10 @@
  {
   "peca": "objetos/lua",
   "descricao": "Lua grande com halo e crateras. Âncora no centro."
+ },
+ {
+  "peca": "objetos/mesa",
+  "descricao": "Mesa de madeira. Base no chão."
  },
  {
   "peca": "objetos/morros",
@@ -166,6 +182,10 @@
  {
   "peca": "objetos/ponteiro",
   "descricao": "Ponteiro fino."
+ },
+ {
+  "peca": "objetos/porta",
+  "descricao": "Porta de madeira fechada, com batente e maçaneta. Base no chão."
  },
  {
   "peca": "objetos/porta_van",
@@ -198,6 +218,14 @@
  {
   "peca": "objetos/rota_2",
   "descricao": "Rota recalculada, dá a volta."
+ },
+ {
+  "peca": "objetos/telefone",
+  "descricao": "Celular com a tela acesa. Base embaixo do aparelho."
+ },
+ {
+  "peca": "objetos/televisao",
+  "descricao": "Televisão antiga de tubo, ligada com chuvisco, sobre os pés. Base no chão."
  },
  {
   "peca": "objetos/van",

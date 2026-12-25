@@ -1,67 +1,20 @@
-{
- "nome": "Geladeira",
- "tipo": "objeto",
- "descricao": "Geladeira velha com a porta amassada e ferrugem. Âncora na base.",
- "ancora": [
-  0,
-  0
- ],
- "cores": {
-  "corpo": "#E5E1D8",
-  "porta": "#D0CCC4",
-  "amassado": "#B8B3A8",
-  "ferrugem": "#8C4A32",
-  "puxador": "#A39E93"
- },
- "itens": [
-  {
-   "ret": [
-    -130,
-    -565,
-    260,
-    565,
-    12
-   ],
-   "cor": "corpo",
-   "traco": true
-  },
-  {
-   "ret": [
-    -120,
-    -550,
-    240,
-    535,
-    8
-   ],
-   "cor": "porta",
-   "traco": true
-  },
-  {
-   "d": "M -80 -380 C -50 -400 -20 -360 10 -380 C 40 -400 70 -370 80 -360 L 80 -260 C 50 -240 20 -270 -10 -250 C -40 -230 -70 -260 -80 -250 Z",
-   "cor": "amassado",
-   "traco": true
-  },
-  {
-   "ret": [
-    -105,
-    -340,
-    20,
-    15,
-    4
-   ],
-   "cor": "ferrugem",
-   "traco": false
-  },
-  {
-   "ret": [
-    60,
-    -460,
-    20,
-    160,
-    4
-   ],
-   "cor": "puxador",
-   "traco": true
-  }
- ]
-}
+{"nome": "geladeira", "tipo": "objeto", "descricao": "Geladeira velha de duas portas, amassada e com ferrugem. Base no chão.", "ancora": [0, 0], "itens": [
+  {"elipse": [0, 0, 155, 13.95], "cor": "#000000", "alfa": 0.22},
+  {"ret": [-112, -20, 34, 22, 4], "cor": "#3A3F4C", "traco": true},
+  {"ret": [78, -20, 34, 22, 4], "cor": "#3A3F4C", "traco": true},
+  {"ret": [-130, -540, 260, 524, 30], "cor": "#E3DDCB", "volume": [7, -3], "traco": true},
+  {"d": "M -130 -372 L 130 -372", "traco": 6},
+  {"d": "M -130 -362 L 130 -362", "contorno": "#8F8A7C", "traco": 2},
+  {"ret": [86, -500, 20, 100, 9], "cor": "#9AA0A8", "traco": true},
+  {"ret": [86, -340, 20, 150, 9], "cor": "#9AA0A8", "traco": true},
+  {"d": "M -78 -276 L -40 -244 L -54 -214 L -84 -236 Z", "cor": "#CFC8B5"},
+  {"d": "M -78 -276 L -54 -252 L -40 -244 L -48 -228 L -54 -214", "traco": 3},
+  {"d": "M -40 -244 L -18 -248", "traco": 2},
+  {"d": "M -130 -80 C -100 -92 -96 -62 -72 -60 C -84 -40 -112 -46 -130 -36 Z", "alfa": 0.85, "cor": "#B0683A"},
+  {"elipse": [-92, -96, 6, 5], "cor": "#B0683A"},
+  {"elipse": [96, -42, 16, 9], "cor": "#B0683A", "alfa": 0.8},
+  {"ret": [-72, -482, 54, 66, 3], "cor": "papel", "traco": true},
+  {"d": "M -62 -462 L -30 -462", "traco": 2.5},
+  {"d": "M -62 -446 L -34 -446", "traco": 2.5},
+  {"elipse": [-45, -484, 8, 8], "cor": "vermelho", "traco": true}
+ ]}

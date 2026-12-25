@@ -1,0 +1,9 @@
+{"nome": "porta", "tipo": "objeto", "descricao": "Porta de madeira fechada, com batente e maçaneta. Base no chão.", "ancora": [0, 0], "itens": [
+  {"ret": [-152, -570, 304, 570, 8], "cor": "#4A3428", "traco": true},
+  {"ret": [-132, -550, 264, 550, 4], "cor": "#9A6B45", "volume": [6, -3], "traco": true},
+  {"ret": [-104, -520, 208, 190, 8], "cor": "#86593A", "traco": true},
+  {"ret": [-104, -290, 208, 250, 8], "cor": "#86593A", "traco": true},
+  {"elipse": [92, -288, 17, 17], "cor": "#D9A033", "traco": true},
+  {"elipse": [87, -293, 5, 5], "cor": "#FFF1C2"},
+  {"ret": [88, -258, 9, 22, 3], "cor": "#2A1A12"}
+ ]}

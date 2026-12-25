@@ -1,0 +1,13 @@
+{"nome": "cadeira", "tipo": "objeto", "descricao": "Cadeira de madeira vista de três quartos. Base no chão.", "ancora": [0, 0], "itens": [
+  {"elipse": [0, 0, 95, 8.549999999999999], "cor": "#000000", "alfa": 0.22},
+  {"ret": [-58, -118, 18, 104, 5], "cor": "#6E4A30", "traco": true},
+  {"ret": [48, -118, 18, 104, 5], "cor": "#6E4A30", "traco": true},
+  {"ret": [-72, -310, 20, 200, 7], "cor": "#8A5C3C", "volume": [4, -2], "traco": true},
+  {"ret": [34, -310, 20, 200, 7], "cor": "#8A5C3C", "traco": true},
+  {"ret": [-58, -300, 104, 36, 10], "cor": "#A8744A", "volume": [3, -3], "traco": true},
+  {"ret": [-58, -238, 104, 24, 8], "cor": "#A8744A", "traco": true},
+  {"ret": [-72, -118, 20, 118, 6], "cor": "#8A5C3C", "volume": [4, -2], "traco": true},
+  {"ret": [62, -118, 20, 118, 6], "cor": "#8A5C3C", "volume": [4, -2], "traco": true},
+  {"d": "M -78 -140 L 58 -140 L 90 -112 L -46 -112 Z", "cor": "#C08A52", "traco": true},
+  {"ret": [-78, -116, 170, 20, 6], "cor": "#A8744A", "traco": true}
+ ]}

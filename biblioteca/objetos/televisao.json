@@ -1,0 +1,18 @@
+{"nome": "televisao", "tipo": "objeto", "descricao": "Televisão antiga de tubo, ligada com chuvisco, sobre os pés. Base no chão.", "ancora": [0, 0], "itens": [
+  {"elipse": [0, 0, 140, 12.6], "cor": "#000000", "alfa": 0.22},
+  {"d": "M -30 -236 L -86 -316", "traco": 5},
+  {"d": "M 24 -236 L 70 -322", "traco": 5},
+  {"elipse": [-86, -316, 7, 7], "cor": "#D9DEE2", "traco": true},
+  {"elipse": [70, -322, 7, 7], "cor": "#D9DEE2", "traco": true},
+  {"d": "M -90 -40 L -112 0", "traco": 12},
+  {"d": "M 90 -40 L 112 0", "traco": 12},
+  {"ret": [-148, -240, 296, 204, 22], "cor": "#8A5C3C", "volume": [6, -3], "traco": true},
+  {"ret": [-128, -220, 200, 164, 26], "cor": "#1B1F27", "traco": true},
+  {"ret": [-116, -208, 176, 140, 22], "cor": "#9FB4BF"},
+  {"d": "M -108 -188 L 52 -188", "traco": 5, "contorno": "#E8EEF2", "repete": [5, 0, 26]},
+  {"d": "M -80 -175 L -20 -175", "traco": 4, "contorno": "#5C7380", "repete": [4, 0, 28]},
+  {"luz": [-28, -138, 170, 140], "cor": "#BFE3FF", "alfa": 0.3},
+  {"elipse": [108, -186, 15, 15], "cor": "#D9DEE2", "traco": true},
+  {"elipse": [108, -142, 15, 15], "cor": "#D9DEE2", "traco": true},
+  {"d": "M 92 -104 L 126 -104", "traco": 4, "repete": [3, 0, 14]}
+ ]}

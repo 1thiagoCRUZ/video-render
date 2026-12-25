@@ -13,7 +13,7 @@ import argparse, base64, json, os, re, struct, subprocess, sys, urllib.request, 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BIB = os.path.join(RAIZ, "biblioteca")
 PASTA = {"personagem": "personagens", "objeto": "objetos", "cenario": "cenarios"}
-EXEMPLO = {"personagem": "personagens/bia", "objeto": "objetos/casa_janela_acesa", "cenario": "cenarios/corredor_predio"}
+EXEMPLO = {"personagem": "personagens/bia", "objeto": "objetos/geladeira", "cenario": "cenarios/corredor_predio"}
 CORRECOES = 2
 # tamanho em unidades da tela (576x1024), ao lado da Bia, que tem 510 de altura
 MEDIDAS = """REGRAS DE DESENHO

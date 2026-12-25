@@ -10,4 +10,4 @@ Este arquivo vai inteiro para o Gemini. A posição das coisas é do código (`m
 - `susto` só nos momentos fortes, no máximo 1 a cada 6 cenas.
 - O lugar muda quando a ação muda de lugar; senão continua o mesmo.
 - Em suspense o protagonista não sorri.
-- `texto` é raro: só na revelação e na pergunta final.
+- `texto` quase sempre fica vazio. Nos momentos mais fortes, escreva 1 ou 2 palavras tiradas da própria fala (ex.: "VAZIA", "É VOCÊ?"), nunca o nome do momento.

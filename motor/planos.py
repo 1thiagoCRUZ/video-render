@@ -27,6 +27,8 @@ EFEITOS = {"ondas_vibracao", "cheiro", "clarao", "zzz", "interrogacao", "olhos_n
 VEICULOS = {"van", "van_andando", "van_traseira", "carro"}
 NO_CHAO = {"escada_madeira", "porta", "mesa", "cama", "cadeira", "geladeira", "elevador", "caixa", "pilha_caixas",
            "caixa_rompida", "caixa_sem_etiqueta", "casa_janela_acesa", "cerca", "vulto", "contorno_corpo"}
+CASAS = {"fachada_casa", "janela"}  # ja tem casa e porta desenhadas
+TEXTO_DE_INSTRUCAO = {"REVELAÇÃO", "REVELACAO", "PERGUNTA", "PERGUNTA FINAL", "VIRADA", "TEXTO", "SUSTO"}
 AO_AR_LIVRE = {"fachada_casa", "rua_deserta", "rodovia", "estrada_lateral", "viaduto"}
 FORA_DA_LISTA = {"cabine", "frente_van", "ceu_estrelado", "chao_estrada"}
 
@@ -87,12 +89,14 @@ class Planos:
     def cena(self, plano, lugar, objeto, expressao, texto, genero, n):
         """uma cena do visual.json; n alterna o lado para cenas vizinhas nao sairem iguais"""
         boneco = "personagens/" + ("bia" if genero == "mulher" else "homem") + "_rig_"
-        if plano == "dirigindo":
-            lugar = "cabine"
+        if plano == "dirigindo" or objeto in ("gps", "gps_tela"):  # o GPS so existe dentro do carro
+            plano, lugar = "dirigindo", "cabine"
         elif lugar not in AO_AR_LIVRE and objeto in VEICULOS:
             objeto = None
         if lugar == "saguao_elevador" and objeto == "elevador":
             objeto = None  # a porta ja faz parte do cenario
+        if lugar in CASAS and objeto in ("porta", "casa_janela_acesa"):
+            objeto = None
         if plano in ("observa", "aponta", "pega", "segura", "destaque") and not objeto:
             plano = "parado"
         if plano in ("pega", "segura") and not self.pequeno(objeto):
@@ -195,7 +199,8 @@ def monta(resposta, cenas, motor, citados=None):
             plano = "observa" if objeto else "parado"
         sozinho = plano in ("ambiente", "destaque")
         expressao = e.get("expressao") if e.get("expressao") in EXPRESSOES else "neutro"
-        texto = str(e.get("texto") or "").strip().upper()[:14]
+        texto = str(e.get("texto") or "").strip().upper()
+        texto = "" if texto.strip(".!?: ") in TEXTO_DE_INSTRUCAO else texto[:14]
         v = planos.cena(plano, lugar, objeto, expressao, texto, genero, n)
         if estilo == "dia":
             v["estilo"] = "dia"

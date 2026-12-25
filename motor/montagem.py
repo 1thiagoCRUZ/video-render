@@ -55,7 +55,7 @@ def legendas(palavras, cenas, visual, fonte="Impact"):
 ScriptType: v4.00+
 PlayResX: 576
 PlayResY: 1024
-WrapStyle: 2
+WrapStyle: 0
 
 [V4+ Styles]
 Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
@@ -67,6 +67,8 @@ Style: I,Impact,84,&H003C4BF9,&H00FFFFFF,&H00091017,&H80000000,0,0,0,0,100,100,0
 [Events]
 Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
 """
+    if fonte == "Bebas Neue":  # e bem mais estreita e baixa que a Impact
+        cab = cab.replace("Impact,56,", "Impact,92,").replace("Impact,84,", "Impact,132,")
     cab = cab.replace("Impact,", fonte + ",")
     limpo = lambda s: str(s).replace("{", "").replace("}", "").replace("\\", "")
     linhas = []

@@ -1,0 +1,12 @@
+{"nome": "quarto_noite", "tipo": "cenario", "descricao": "Quarto à noite com janela, luar e rodapé. Serve para qualquer cena dentro de casa de madrugada.", "itens": [
+  {"ret": [0, 0, 576, 1024, 0], "cor": "#1F2547"},
+  {"luz": [150, 330, 380, 480], "cor": "#4A5A9A", "alfa": 0.6},
+  {"ret": [64, 200, 190, 230, 6], "cor": "#0E1330", "traco": true},
+  {"elipse": [204, 254, 24, 24], "cor": "#EFE9CF"},
+  {"d": "M 159 200 L 159 430", "traco": 6},
+  {"d": "M 64 315 L 254 315", "traco": 6},
+  {"ret": [380, 280, 120, 90, 4], "cor": "#2E3A5E", "traco": true},
+  {"d": "M 392 356 L 424 316 L 446 340 L 470 306 L 490 356 Z", "cor": "#3F5A55"},
+  {"ret": [0, 786, 576, 238, 0], "cor": "#40303A", "degrade": [786, "#40303A", 1024, "#140E16"]},
+  {"d": "M 0 786 L 576 786", "traco": 5}
+ ]}

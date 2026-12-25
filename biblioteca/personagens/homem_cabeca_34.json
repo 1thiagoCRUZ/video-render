@@ -1,0 +1,9 @@
+{"nome": "homem_cabeca_34", "tipo": "personagem", "descricao": "Cabeça do homem, três quartos para a direita.", "ancora": [0, -398], "cores": {"pele": "#B57A55", "cabelo": "#1E1612", "blusa": "#3D5A80", "calca": "#262A33"}, "itens": [
+  {"parte": "cabeca", "d": "M -56 -410 C -58 -452 -30 -464 6 -464 C 46 -464 70 -440 68 -404 C 68 -396 76 -388 68 -380 C 64 -348 40 -332 14 -332 C -26 -332 -54 -362 -56 -410 Z", "cor": "pele", "traco": true, "volume": [6, -3]},
+  {"parte": "orelha", "elipse": [-44, -386, 11, 15], "cor": "pele", "traco": true},
+  {"parte": "franja", "d": "M -60 -394 C -86 -500 78 -504 70 -418 C 62 -438 52 -446 40 -448 C 8 -436 -24 -440 -34 -438 C -40 -420 -46 -404 -60 -394 Z", "cor": "cabelo", "traco": true},
+  {"peca": "rostos/sobrancelhas/{expressao}", "em": [17, -422], "escala": [0.86, 1]},
+  {"peca": "rostos/olhos/{expressao}", "em": [17, -392], "escala": [0.86, 1]},
+  {"peca": "rostos/boca/{expressao}", "em": [20, -350], "escala": [0.86, 1]},
+  {"parte": "nariz", "d": "M 53 -373 Q 64 -364 53 -360", "traco": 4}
+ ]}

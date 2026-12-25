@@ -12,6 +12,7 @@ from gerar_peca import BIB, CORRECOES, PASTA, RAIZ, catalogo, criar, gemini, ler
 EXPRESSOES = ["neutro", "feliz", "bravo", "assustado", "triste", "desconfiado"]
 CAMERAS = ["aproxima", "afasta", "lado", "treme"]
 MAX_PECAS_NOVAS = 6
+MAX_CENARIO_SEGUIDO = 4
 
 def extrai(texto):
     ini = min(i for i in (texto.find("["), texto.find("{")) if i >= 0)
@@ -35,9 +36,13 @@ def prompt_pecas(cenas):
 def prompt_visual(cenas, erro):
     texto = (
         f"Voce dirige uma animacao 2D vertical (576x1024). Para cada uma das {len(cenas)} cenas abaixo, escreva o que aparece.\n"
-        "Regras: mostre a acao que a fala descreve (nao so ilustre); varie o enquadramento entre cenas vizinhas; a protagonista e sempre a Bia, "
-        "com as pecas personagens/bia_rig_frente (poses de frente) ou personagens/bia_rig_34 (tres quartos virada para a direita; espelhar para a esquerda); "
-        "pes perto de y=950, escala 1 (close: escala 1.8 a 2.2 e y 1300). Use apenas pecas e poses das listas. Nao cubra o topo (y<200), onde vai a legenda.\n"
+        "Regras: mostre a acao que a fala descreve (nao so ilustre); varie o enquadramento entre cenas vizinhas. "
+        "PROTAGONISTA: se a historia fala de um homem use personagens/homem_rig_frente (de frente) ou personagens/homem_rig_34 (tres quartos para a direita; espelhar para a esquerda); "
+        "se fala de uma mulher use personagens/bia_rig_frente ou personagens/bia_rig_34. Use o mesmo na historia toda. Pes perto de y=950, escala 1 (close: escala 1.8 a 2.2 e y 1300). "
+        "COMPOSICAO: o protagonista aparece em pelo menos 2 de cada 3 cenas, agindo. Objeto nunca flutua: fica na mao dele (\"segura\"), no chao (y perto de 940), "
+        "em cima de um movel ou pendurado onde faz sentido. O cenario muda conforme o lugar da acao; "
+        f"no maximo {MAX_CENARIO_SEGUIDO} cenas seguidas com o mesmo. Historia de noite ou de suspense usa estilo \"noite\" e cenarios escuros. "
+        "Use apenas pecas e poses das listas. Nao cubra o topo (y<200), onde vai a legenda.\n"
         f"Cada cena: {{\"estilo\": \"dia\" ou \"noite\", \"camera\": um de {CAMERAS}, \"itens\": [...], opcional \"foco\": [x, y, zoom], "
         "opcional \"impacto\": [\"TEXTO CURTO\", x, y], opcional \"cartao\": [\"TITULO\", \"valor\"]}. O primeiro item e o cenario.\n"
         f"Expressoes: {EXPRESSOES}\n\nPECAS\n{lista_de_pecas()}\n\nPOSES\n{poses()}\n\nFORMATO DOS ITENS\n{ler(os.path.join(BIB, 'FORMATO.md'))}\n"
@@ -75,6 +80,20 @@ def confere(visual, cenas):
     if falhas:  # todos de uma vez: sao poucas correcoes
         raise ValueError("; ".join(falhas[:20]))
 
+def composicao(visual):
+    """o que deixa o video pobre; vale uma correcao, mas nao derruba o render"""
+    falhas = []
+    com = sum(any("_rig_" in it.get("peca", "") for it in v["itens"]) for v in visual)
+    if com * 3 < len(visual) * 2:
+        falhas.append(f"o protagonista so aparece em {com} de {len(visual)} cenas (minimo 2 de cada 3)")
+    fundos = [v["itens"][0].get("peca") for v in visual]
+    seguidas = 1
+    for n in range(1, len(fundos)):
+        seguidas = seguidas + 1 if fundos[n] == fundos[n - 1] else 1
+        if seguidas == MAX_CENARIO_SEGUIDO + 1:
+            falhas.append(f"cena {n + 1}: cenario {fundos[n]} repetido mais de {MAX_CENARIO_SEGUIDO} vezes seguidas")
+    return "; ".join(falhas[:10])
+
 def gerar(job, motor, resposta=None):
     destino = os.path.join(job, "visual.json")
     if os.path.exists(destino):
@@ -88,7 +107,7 @@ def gerar(job, motor, resposta=None):
                 criar(p, motor, None)
         except (ValueError, KeyError, IndexError, OSError) as e:
             print("sem pecas novas:", e)
-    erro = None
+    erro = reserva = None
     for tentativa in range(1 + CORRECOES):
         try:
             visual = extrai(ler(resposta) if resposta else gemini(prompt_visual(cenas, erro)))
@@ -100,14 +119,23 @@ def gerar(job, motor, resposta=None):
             r = subprocess.run([sys.executable, os.path.join(RAIZ, "motor", "montagem.py"), job, "--motor", motor, "--validar"],
                                capture_output=True, text=True, errors="replace", timeout=400)
             if r.returncode == 0:
-                print(f"visual.json pronto: {len(visual)} cenas")
-                return True
-            erro = r.stderr.strip()[-600:]
+                erro = composicao(visual)
+                if not erro:
+                    print(f"visual.json pronto: {len(visual)} cenas")
+                    return True
+                reserva = visual
+            else:
+                erro = r.stderr.strip()[-600:]
         except (ValueError, KeyError, TypeError, AttributeError, IndexError, OSError, subprocess.TimeoutExpired) as e:
             erro = f"{type(e).__name__}: {e}"
         if os.path.exists(destino):
             os.remove(destino)
         print(f"tentativa {tentativa + 1} recusada: {erro}")
+    if reserva:  # o motor aceita; melhor que voltar ao render antigo
+        with open(destino, "w", encoding="utf-8", newline="\n") as f:
+            json.dump(reserva, f, ensure_ascii=False, indent=1)
+        print(f"visual.json pronto com ressalvas de composicao: {len(reserva)} cenas")
+        return True
     return False
 
 if __name__ == "__main__":

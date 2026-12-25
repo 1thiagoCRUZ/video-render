@@ -1,0 +1,19 @@
+{"nome": "corredor_hotel_noite", "tipo": "cenario", "descricao": "Corredor de hotel escuro, com portas fechadas e uma luminária. Para suspense.", "itens": [
+  {"ret": [0, 0, 576, 1024, 0], "cor": "#2B2440"},
+  {"luz": [288, 140, 380, 480], "cor": "#6A5478", "alfa": 0.55},
+  {"ret": [0, 610, 576, 176, 0], "cor": "#1F1A30"},
+  {"d": "M 0 610 L 576 610", "traco": 5},
+  {"ret": [30, 300, 130, 486, 4], "cor": "#4A2C22", "traco": true},
+  {"ret": [416, 300, 130, 486, 4], "cor": "#4A2C22", "traco": true},
+  {"ret": [52, 330, 86, 170, 4], "cor": "#3B221B", "traco": 3},
+  {"ret": [438, 330, 86, 170, 4], "cor": "#3B221B", "traco": 3},
+  {"elipse": [138, 560, 8, 8], "cor": "#C9A24A", "traco": 3},
+  {"elipse": [438, 560, 8, 8], "cor": "#C9A24A", "traco": 3},
+  {"d": "M 288 0 L 288 90", "traco": 4},
+  {"d": "M 250 120 L 326 120 L 308 88 L 268 88 Z", "cor": "#C9A24A", "traco": true},
+  {"d": "M 260 122 L 316 122 L 420 786 L 156 786 Z", "cor": "#FFE9B0", "alfa": 0.08},
+  {"ret": [0, 786, 576, 238, 0], "cor": "#4A2431", "degrade": [786, "#4A2431", 1024, "#160B12"]},
+  {"d": "M 0 786 L 576 786", "traco": 5},
+  {"d": "M 190 786 L 60 1024", "traco": 4, "contorno": "#7A3A48"},
+  {"d": "M 386 786 L 516 1024", "traco": 4, "contorno": "#7A3A48"}
+ ]}

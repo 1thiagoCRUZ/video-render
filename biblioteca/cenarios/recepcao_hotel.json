@@ -1,0 +1,22 @@
+{"nome": "recepcao_hotel", "tipo": "cenario", "descricao": "Recepção de hotel à noite: quadro de chaves, abajur e balcão (tampo em y=700, x de 290 a 576: apoie objetos ali). Personagem à esquerda do balcão.", "itens": [
+  {"ret": [0, 0, 576, 1024, 0], "cor": "#3A2A3E"},
+  {"luz": [430, 520, 380, 480], "cor": "#8A5A55", "alfa": 0.7},
+  {"ret": [0, 600, 576, 186, 0], "cor": "#2C1F31"},
+  {"d": "M 0 600 L 576 600", "traco": 5},
+  {"ret": [330, 250, 200, 230, 8], "cor": "#4A2E22", "traco": true},
+  {"d": "M 352 296 L 508 296", "traco": 4, "repete": [3, 0, 62]},
+  {"elipse": [370, 308, 7, 7], "cor": "#D9A033", "traco": 3, "repete": [4, 42, 0]},
+  {"elipse": [370, 370, 7, 7], "cor": "#D9A033", "traco": 3, "repete": [3, 42, 0]},
+  {"ret": [60, 230, 170, 120, 6], "cor": "#141A33", "traco": true},
+  {"elipse": [182, 268, 18, 18], "cor": "#E9E2C8"},
+  {"d": "M 145 230 L 145 350", "traco": 5},
+  {"ret": [0, 786, 576, 238, 0], "cor": "#4B2F2A", "degrade": [786, "#4B2F2A", 1024, "#1E1216"]},
+  {"d": "M 0 786 L 576 786", "traco": 5},
+  {"ret": [290, 700, 300, 190, 6], "cor": "#6B4029", "traco": true},
+  {"ret": [276, 688, 320, 26, 6], "cor": "#8A5535", "traco": true},
+  {"ret": [316, 740, 100, 110, 6], "cor": "#5A3422", "traco": 3},
+  {"ret": [440, 740, 100, 110, 6], "cor": "#5A3422", "traco": 3},
+  {"d": "M 512 688 L 512 620", "traco": 8},
+  {"d": "M 478 624 L 546 624 L 532 578 L 492 578 Z", "cor": "#F2C75C", "traco": true},
+  {"luz": [512, 628, 110, 90], "cor": "#FFD98A", "alfa": 0.45}
+ ]}

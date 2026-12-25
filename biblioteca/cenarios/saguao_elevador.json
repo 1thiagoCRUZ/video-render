@@ -1,0 +1,19 @@
+{"nome": "saguao_elevador", "tipo": "cenario", "descricao": "Saguão do elevador à noite: porta de aço embutida na parede (x de 160 a 416, fechada) com visor em cima e botão à direita. A porta já faz parte do cenário: não ponha outro elevador por cima. Personagem ao lado, em x=100 ou x=480.", "itens": [
+  {"ret": [0, 0, 576, 1024, 0], "cor": "#22303F"},
+  {"luz": [288, 330, 380, 480], "cor": "#4C6B78", "alfa": 0.6},
+  {"ret": [0, 620, 576, 166, 0], "cor": "#1A2530"},
+  {"d": "M 0 620 L 576 620", "traco": 5},
+  {"ret": [140, 250, 296, 536, 4], "cor": "#5E6670", "traco": true},
+  {"ret": [162, 274, 126, 512, 0], "cor": "#939CA6", "traco": true},
+  {"ret": [288, 274, 126, 512, 0], "cor": "#868F99", "traco": true},
+  {"d": "M 182 290 L 182 770", "traco": 5, "contorno": "#C5CCD3"},
+  {"d": "M 394 290 L 394 770", "traco": 3, "contorno": "#5E6670"},
+  {"ret": [238, 190, 100, 48, 8], "cor": "#12090C", "traco": true},
+  {"d": "M 262 226 L 274 202 L 286 226 Z", "cor": "#FF5A45"},
+  {"ret": [298, 204, 18, 22, 2], "cor": "#3A1512"},
+  {"ret": [456, 500, 40, 76, 8], "cor": "#C5CCD3", "traco": true},
+  {"elipse": [476, 522, 8, 8], "cor": "#FF5A45", "traco": 3},
+  {"elipse": [476, 552, 8, 8], "cor": "#4A525C", "traco": 3},
+  {"ret": [0, 786, 576, 238, 0], "cor": "#39404B", "degrade": [786, "#39404B", 1024, "#12161D"]},
+  {"d": "M 0 786 L 576 786", "traco": 5}
+ ]}

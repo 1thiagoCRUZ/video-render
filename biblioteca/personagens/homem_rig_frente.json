@@ -1,0 +1,6 @@
+{"nome": "homem_rig_frente", "tipo": "personagem", "descricao": "HOMEM articulado, de frente (porteiro, funcionário, morador: cabelo curto, camisa azul de uniforme). Use para protagonista masculino. Origem nos pés. Use com \"pose\".", "ancora": [0, 0], "cores": {"pele": "#B57A55", "cabelo": "#1E1612", "blusa": "#3D5A80", "punho": "#2E4563", "calca": "#262A33", "bolso": "#34507A"}, "itens": [
+  {"elipse": [0, 2, 92, 15], "cor": "#000000", "alfa": 0.22},
+  {"parte": "perna_e", "osso": {"de": [-22, -184], "comp": [86, 82], "juntas": ["quadril_e", "joelho_e"], "ponta": "maos/tenis"}, "membro": 30, "cor": "calca"},
+  {"parte": "perna_d", "osso": {"de": [22, -184], "comp": [86, 82], "juntas": ["quadril_d", "joelho_d"], "ponta": "maos/tenis"}, "membro": 30, "cor": "calca"},
+  {"peca": "personagens/homem_tronco_frente", "em": [0, -178], "junta": "tronco"}
+ ]}

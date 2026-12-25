@@ -1,0 +1,9 @@
+{"nome": "homem_cabeca_frente", "tipo": "personagem", "descricao": "Cabeça do homem, de frente.", "ancora": [0, -398], "cores": {"pele": "#B57A55", "cabelo": "#1E1612", "blusa": "#3D5A80", "calca": "#262A33"}, "itens": [
+  {"parte": "orelha", "elipse": [-68, -390, 11, 15], "cor": "pele", "traco": true},
+  {"parte": "orelha", "elipse": [68, -390, 11, 15], "cor": "pele", "traco": true},
+  {"parte": "cabeca", "elipse": [0, -398, 68, 66], "cor": "pele", "traco": true, "volume": [6, -3]},
+  {"parte": "franja", "d": "M -72 -400 C -88 -500 86 -500 72 -400 C 66 -420 64 -440 50 -446 C 20 -436 -30 -440 -52 -448 C -66 -436 -68 -420 -72 -400 Z", "cor": "cabelo", "traco": true},
+  {"peca": "rostos/sobrancelhas/{expressao}", "em": [0, -422], "escala": [1, 1]},
+  {"peca": "rostos/olhos/{expressao}", "em": [0, -392], "escala": [1, 1]},
+  {"peca": "rostos/boca/{expressao}", "em": [1, -354], "escala": [1, 1]}
+ ]}

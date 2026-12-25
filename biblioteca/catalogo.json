@@ -36,6 +36,30 @@
   "descricao": "Tronco, braços e cabeça da Bia de frente."
  },
  {
+  "peca": "personagens/homem_cabeca_34",
+  "descricao": "Cabeça do homem, três quartos para a direita."
+ },
+ {
+  "peca": "personagens/homem_cabeca_frente",
+  "descricao": "Cabeça do homem, de frente."
+ },
+ {
+  "peca": "personagens/homem_rig_34",
+  "descricao": "HOMEM articulado, três quartos para a direita (espelhar para a esquerda). Use para protagonista masculino. Origem nos pés."
+ },
+ {
+  "peca": "personagens/homem_rig_frente",
+  "descricao": "HOMEM articulado, de frente (porteiro, funcionário, morador: cabelo curto, camisa azul de uniforme). Use para protagonista masculino. Origem nos pés. Use com \"pose\"."
+ },
+ {
+  "peca": "personagens/homem_tronco_34",
+  "descricao": "Tronco, braços e cabeça do homem, três quartos."
+ },
+ {
+  "peca": "personagens/homem_tronco_frente",
+  "descricao": "Tronco, braços e cabeça do homem, de frente."
+ },
+ {
   "peca": "personagens/vigia",
   "descricao": "Vigia noturno: boné azul, jaqueta, cinto, lanterna na mão. Origem nos pés."
  },
@@ -288,6 +312,10 @@
   "descricao": "Chão iluminado da metade de baixo."
  },
  {
+  "peca": "cenarios/corredor_hotel_noite",
+  "descricao": "Corredor de hotel escuro, com portas fechadas e uma luminária. Para suspense."
+ },
+ {
   "peca": "cenarios/corredor_predio",
   "descricao": "Parede verde-clara com luz, lambri e piso."
  },
@@ -312,12 +340,28 @@
   "descricao": "Janela da sala vista de perto, por fora, destrancada e com a luz acesa."
  },
  {
+  "peca": "cenarios/poco_elevador",
+  "descricao": "Interior escuro do poço do elevador: concreto, trilhos, cabos e chão de ferro. Para cenas dentro do poço ou atrás da porta."
+ },
+ {
+  "peca": "cenarios/quarto_noite",
+  "descricao": "Quarto à noite com janela, luar e rodapé. Serve para qualquer cena dentro de casa de madrugada."
+ },
+ {
+  "peca": "cenarios/recepcao_hotel",
+  "descricao": "Recepção de hotel à noite: quadro de chaves, abajur e balcão (tampo em y=700, x de 290 a 576: apoie objetos ali). Personagem à esquerda do balcão."
+ },
+ {
   "peca": "cenarios/rodovia",
   "descricao": "Pátio do centro de distribuição na beira da rodovia, à noite."
  },
  {
   "peca": "cenarios/rua_deserta",
   "descricao": "Rua vazia à noite com prédios apagados."
+ },
+ {
+  "peca": "cenarios/saguao_elevador",
+  "descricao": "Saguão do elevador à noite: porta de aço embutida na parede (x de 160 a 416, fechada) com visor em cima e botão à direita. A porta já faz parte do cenário: não ponha outro elevador por cima. Personagem ao lado, em x=100 ou x=480."
  },
  {
   "peca": "cenarios/viaduto",

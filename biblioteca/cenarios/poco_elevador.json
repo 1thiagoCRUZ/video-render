@@ -1,0 +1,14 @@
+{"nome": "poco_elevador", "tipo": "cenario", "descricao": "Interior escuro do poço do elevador: concreto, trilhos, cabos e chão de ferro. Para cenas dentro do poço ou atrás da porta.", "itens": [
+  {"ret": [0, 0, 576, 1024, 0], "cor": "#15141C"},
+  {"luz": [288, 200, 380, 480], "cor": "#3A3A52", "alfa": 0.8},
+  {"d": "M 0 150 L 576 150", "traco": 4, "contorno": "#2A2A36", "repete": [5, 0, 150]},
+  {"ret": [46, 0, 26, 786, 0], "cor": "#3B3D48", "traco": true},
+  {"ret": [504, 0, 26, 786, 0], "cor": "#3B3D48", "traco": true},
+  {"d": "M 250 0 L 250 470", "traco": 7, "contorno": "#565A66"},
+  {"d": "M 300 0 L 300 470", "traco": 7, "contorno": "#565A66"},
+  {"ret": [190, 470, 170, 60, 6], "cor": "#2E3038", "traco": true},
+  {"d": "M 190 500 L 360 500", "traco": 4, "contorno": "#8A7433"},
+  {"ret": [0, 786, 576, 238, 0], "cor": "#2B2A30", "degrade": [786, "#2B2A30", 1024, "#0A090E"]},
+  {"d": "M 0 786 L 576 786", "traco": 5},
+  {"d": "M 30 830 L 546 830", "traco": 4, "contorno": "#4A4A55", "repete": [4, 0, 48]}
+ ]}

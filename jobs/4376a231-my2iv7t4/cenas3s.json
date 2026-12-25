@@ -1,0 +1,282 @@
+[
+ {
+  "n": 1,
+  "inicio": 0.0,
+  "fim": 2.206,
+  "dur": 2.206,
+  "texto": "A pousada na serra tinha sete quartos"
+ },
+ {
+  "n": 2,
+  "inicio": 2.206,
+  "fim": 4.83,
+  "dur": 2.624,
+  "texto": "no anúncio, mas a escada escondida levava"
+ },
+ {
+  "n": 3,
+  "inicio": 4.83,
+  "fim": 7.494,
+  "dur": 2.664,
+  "texto": "para o oitavo cômodo. Cheguei ao local"
+ },
+ {
+  "n": 4,
+  "inicio": 7.494,
+  "fim": 10.153,
+  "dur": 2.659,
+  "texto": "num domingo chuvoso para passar o fim de semana"
+ },
+ {
+  "n": 5,
+  "inicio": 10.153,
+  "fim": 12.992,
+  "dur": 2.839,
+  "texto": "escrevendo um relatório de auditoria urgente."
+ },
+ {
+  "n": 6,
+  "inicio": 12.992,
+  "fim": 15.319,
+  "dur": 2.327,
+  "texto": "O gerente me entregou a chave do quarto"
+ },
+ {
+  "n": 7,
+  "inicio": 15.319,
+  "fim": 17.781,
+  "dur": 2.462,
+  "texto": "quatro e avisou que a porta no fim do corredor"
+ },
+ {
+  "n": 8,
+  "inicio": 17.781,
+  "fim": 20.457,
+  "dur": 2.676,
+  "texto": "de serviço ficava sempre trancada."
+ },
+ {
+  "n": 9,
+  "inicio": 20.457,
+  "fim": 22.877,
+  "dur": 2.42,
+  "texto": "Deixe minhas coisas na mesa de madeira,"
+ },
+ {
+  "n": 10,
+  "inicio": 22.877,
+  "fim": 25.176,
+  "dur": 2.299,
+  "texto": "tomei um banho quente e notei que a tomada"
+ },
+ {
+  "n": 11,
+  "inicio": 25.176,
+  "fim": 27.888,
+  "dur": 2.712,
+  "texto": "do abajur emitia um zumbido estranho."
+ },
+ {
+  "n": 12,
+  "inicio": 27.888,
+  "fim": 30.639,
+  "dur": 2.751,
+  "texto": "O zumbido constante parecia vir de dentro"
+ },
+ {
+  "n": 13,
+  "inicio": 30.639,
+  "fim": 32.822,
+  "dur": 2.183,
+  "texto": "da parede dos fundos do quarto."
+ },
+ {
+  "n": 14,
+  "inicio": 32.822,
+  "fim": 35.77,
+  "dur": 2.948,
+  "texto": "À meia-noite, o silêncio da serra foi quebrado"
+ },
+ {
+  "n": 15,
+  "inicio": 35.77,
+  "fim": 38.418,
+  "dur": 2.648,
+  "texto": "por um ruido metálico repetitivo."
+ },
+ {
+  "n": 16,
+  "inicio": 38.418,
+  "fim": 40.502,
+  "dur": 2.084,
+  "texto": "O som parecia alguém riscando"
+ },
+ {
+  "n": 17,
+  "inicio": 40.502,
+  "fim": 42.946,
+  "dur": 2.444,
+  "texto": "o metal com uma agulha bem devagar."
+ },
+ {
+  "n": 18,
+  "inicio": 42.946,
+  "fim": 45.75,
+  "dur": 2.804,
+  "texto": "Abri a porta do corredor e vi apenas sombras"
+ },
+ {
+  "n": 19,
+  "inicio": 45.75,
+  "fim": 48.299,
+  "dur": 2.549,
+  "texto": "longas projetadas pela luz amarela."
+ },
+ {
+  "n": 20,
+  "inicio": 48.299,
+  "fim": 50.383,
+  "dur": 2.084,
+  "texto": "A única lâmpada ainda funcionava"
+ },
+ {
+  "n": 21,
+  "inicio": 50.383,
+  "fim": 52.797,
+  "dur": 2.414,
+  "texto": "no teto do corredor escuro. Segui"
+ },
+ {
+  "n": 22,
+  "inicio": 52.797,
+  "fim": 55.299,
+  "dur": 2.502,
+  "texto": "o som até a ponta do corredor escuro."
+ },
+ {
+  "n": 23,
+  "inicio": 55.299,
+  "fim": 57.574,
+  "dur": 2.275,
+  "texto": "Encontrei a pequena escada de madeira"
+ },
+ {
+  "n": 24,
+  "inicio": 57.574,
+  "fim": 60.361,
+  "dur": 2.787,
+  "texto": "que levava direto para o telhado da pousada."
+ },
+ {
+  "n": 25,
+  "inicio": 60.361,
+  "fim": 62.944,
+  "dur": 2.583,
+  "texto": "A portinhola do oitavo cômodo estava"
+ },
+ {
+  "n": 26,
+  "inicio": 62.944,
+  "fim": 65.138,
+  "dur": 2.194,
+  "texto": "entreaberta. De lá vinha"
+ },
+ {
+  "n": 27,
+  "inicio": 65.138,
+  "fim": 67.239,
+  "dur": 2.101,
+  "texto": "um cheiro forte de cera derretida"
+ },
+ {
+  "n": 28,
+  "inicio": 67.239,
+  "fim": 69.219,
+  "dur": 1.98,
+  "texto": "misturada com papel velho."
+ },
+ {
+  "n": 29,
+  "inicio": 69.219,
+  "fim": 71.971,
+  "dur": 2.752,
+  "texto": "Aproximei o rosto da fresta e vi pilhas"
+ },
+ {
+  "n": 30,
+  "inicio": 71.971,
+  "fim": 74.251,
+  "dur": 2.28,
+  "texto": "de cadernos pretos preenchidos."
+ },
+ {
+  "n": 31,
+  "inicio": 74.251,
+  "fim": 76.69,
+  "dur": 2.439,
+  "texto": "Eram cadernos preenchidos com a minha própria"
+ },
+ {
+  "n": 32,
+  "inicio": 76.69,
+  "fim": 79.267,
+  "dur": 2.577,
+  "texto": "letra cursiva. Eles relatavam"
+ },
+ {
+  "n": 33,
+  "inicio": 79.267,
+  "fim": 81.92,
+  "dur": 2.653,
+  "texto": "com detalhes cada pensamento que tive desde"
+ },
+ {
+  "n": 34,
+  "inicio": 81.92,
+  "fim": 84.236,
+  "dur": 2.316,
+  "texto": "a viagem. A porta rangeu"
+ },
+ {
+  "n": 35,
+  "inicio": 84.236,
+  "fim": 86.802,
+  "dur": 2.566,
+  "texto": "sozinha com uma rajada fria de vento."
+ },
+ {
+  "n": 36,
+  "inicio": 86.802,
+  "fim": 89.669,
+  "dur": 2.867,
+  "texto": "O trinco despencou do lado de fora me trancando"
+ },
+ {
+  "n": 37,
+  "inicio": 89.669,
+  "fim": 92.305,
+  "dur": 2.636,
+  "texto": "no escuro. Na mesa central iluminada"
+ },
+ {
+  "n": 38,
+  "inicio": 92.305,
+  "fim": 94.668,
+  "dur": 2.363,
+  "texto": "por velas, vi meu relatório de auditoria"
+ },
+ {
+  "n": 39,
+  "inicio": 94.668,
+  "fim": 97.013,
+  "dur": 2.345,
+  "texto": "finalizado. Vi o documento"
+ },
+ {
+  "n": 40,
+  "inicio": 97.013,
+  "fim": 99.427,
+  "dur": 2.414,
+  "texto": "assinado com uma data que ainda não chegou."
+ }
+]

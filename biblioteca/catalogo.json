@@ -84,6 +84,10 @@
   "descricao": "Caderneta de capa preta com anotações de ocorrências"
  },
  {
+  "peca": "objetos/cadernos_pretos",
+  "descricao": "Pilha de cadernos pretos de capa dura com folhas escritas."
+ },
+ {
   "peca": "objetos/caixa",
   "descricao": "Pacote de papelão com etiqueta. Âncora na base."
  },
@@ -142,6 +146,10 @@
  {
   "peca": "objetos/elevador",
   "descricao": "Portas de metal entreabertas, visor vermelho com seta. Âncora na base."
+ },
+ {
+  "peca": "objetos/escada_madeira",
+  "descricao": "Pequena escada de mão feita de madeira envelhecida."
  },
  {
   "peca": "objetos/faixa_predios",

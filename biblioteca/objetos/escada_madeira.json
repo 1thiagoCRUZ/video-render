@@ -1,0 +1,71 @@
+{
+ "nome": "escada_madeira",
+ "tipo": "objeto",
+ "descricao": "Pequena escada de mão feita de madeira envelhecida.",
+ "ancora": [
+  0,
+  0
+ ],
+ "cores": {
+  "madeira": "#8B5A2B",
+  "madeira_clara": "#A06B35",
+  "madeira_escura": "#5C3A21"
+ },
+ "itens": [
+  {
+   "elipse": [
+    0,
+    0,
+    45,
+    8
+   ],
+   "cor": "#000000",
+   "alfa": 0.25
+  },
+  {
+   "d": "M -35 0 L -25 -100 L -15 -100 L -25 0 Z",
+   "cor": "madeira",
+   "traco": true
+  },
+  {
+   "d": "M 35 0 L 25 -100 L 15 -100 L 25 0 Z",
+   "cor": "madeira",
+   "traco": true
+  },
+  {
+   "d": "M -28 -20 L 28 -20 L 26 -28 L -26 -28 Z",
+   "cor": "madeira_clara",
+   "traco": true
+  },
+  {
+   "d": "M -26 -45 L 26 -45 L 24 -53 L -24 -53 Z",
+   "cor": "madeira_clara",
+   "traco": true
+  },
+  {
+   "d": "M -24 -70 L 24 -70 L 22 -78 L -22 -78 Z",
+   "cor": "madeira_clara",
+   "traco": true
+  },
+  {
+   "d": "M -22 -95 L 22 -95 L 20 -100 L -20 -100 Z",
+   "cor": "madeira_clara",
+   "traco": true
+  },
+  {
+   "d": "M -22 -35 L -18 -35",
+   "contorno": "madeira_escura",
+   "traco": 2
+  },
+  {
+   "d": "M 15 -60 L 20 -55",
+   "contorno": "madeira_escura",
+   "traco": 2
+  },
+  {
+   "d": "M -10 -85 L -5 -80",
+   "contorno": "madeira_escura",
+   "traco": 2
+  }
+ ]
+}

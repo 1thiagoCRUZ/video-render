@@ -1,0 +1,137 @@
+{
+ "nome": "cadernos_pretos",
+ "tipo": "objeto",
+ "descricao": "Pilha de cadernos pretos de capa dura com folhas escritas.",
+ "ancora": [
+  0,
+  0
+ ],
+ "cores": {
+  "capa": "#1C1C1C",
+  "folha": "#F2EFE9",
+  "linha": "#7A8288",
+  "lombada": "#0D0D0D",
+  "sombra": "#000000"
+ },
+ "itens": [
+  {
+   "elipse": [
+    0,
+    0,
+    75,
+    14
+   ],
+   "cor": "sombra",
+   "alfa": 0.25
+  },
+  {
+   "ret": [
+    -65,
+    -28,
+    130,
+    28,
+    4
+   ],
+   "cor": "capa",
+   "traco": true
+  },
+  {
+   "ret": [
+    -62,
+    -24,
+    124,
+    20,
+    2
+   ],
+   "cor": "folha"
+  },
+  {
+   "d": "M -50 -18 L 40 -18 M -50 -12 L 35 -12 M -50 -6 L 25 -6",
+   "traco": 1.5,
+   "contorno": "linha"
+  },
+  {
+   "ret": [
+    -68,
+    -55,
+    136,
+    29,
+    4
+   ],
+   "cor": "capa",
+   "traco": true
+  },
+  {
+   "ret": [
+    -65,
+    -51,
+    130,
+    21,
+    2
+   ],
+   "cor": "folha"
+  },
+  {
+   "d": "M -50 -45 L 45 -45 M -50 -39 L 30 -39 M -50 -33 L 40 -33",
+   "traco": 1.5,
+   "contorno": "linha"
+  },
+  {
+   "ret": [
+    -63,
+    -80,
+    126,
+    27,
+    4
+   ],
+   "cor": "capa",
+   "traco": true
+  },
+  {
+   "ret": [
+    -60,
+    -76,
+    120,
+    19,
+    2
+   ],
+   "cor": "folha"
+  },
+  {
+   "d": "M -45 -70 L 35 -70 M -45 -64 L 20 -64 M -45 -58 L 40 -58",
+   "traco": 1.5,
+   "contorno": "linha"
+  },
+  {
+   "ret": [
+    -66,
+    -108,
+    132,
+    30,
+    4
+   ],
+   "cor": "capa",
+   "traco": true
+  },
+  {
+   "ret": [
+    -63,
+    -104,
+    126,
+    22,
+    2
+   ],
+   "cor": "folha"
+  },
+  {
+   "d": "M -50 -98 L 45 -98 M -50 -92 L 25 -92 M -50 -86 L 35 -86",
+   "traco": 1.5,
+   "contorno": "linha"
+  },
+  {
+   "d": "M -66 -108 C -63 -102 -63 -28 -65 -28 Z",
+   "cor": "lombada",
+   "traco": true
+  }
+ ]
+}

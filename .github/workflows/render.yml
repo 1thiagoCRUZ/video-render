@@ -68,5 +68,5 @@ jobs:
           N8N_TOKEN: ${{ secrets.N8N_TOKEN }}
         run: |
           if [ -z "$N8N_WEBHOOK" ]; then echo "sem webhook configurado, pulando"; exit 0; fi
-          curl -sS -X POST "$N8N_WEBHOOK" -H "Content-Type: application/json" \
+          curl -sS --connect-timeout 20 --retry 5 --retry-delay 30 -X POST "$N8N_WEBHOOK" -H "Content-Type: application/json" \
             -d "{\"token\":\"$N8N_TOKEN\",\"page_id\":\"${{ inputs.page_id }}\",\"ok\":\"${{ job.status }}\",\"url\":\"${{ steps.rel.outputs.url }}\",\"run\":\"https://github.com/${{ github.repository }}/actions/runs/${{ github.run_id }}\"}"

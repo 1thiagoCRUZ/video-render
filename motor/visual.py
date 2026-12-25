@@ -53,13 +53,15 @@ def confere(visual, cenas):
         raise ValueError(f"esperava uma lista com {len(cenas)} cenas")
     def existe(nome):
         return re.fullmatch(r"[a-z0-9_/]+", nome) and os.path.isfile(os.path.join(BIB, nome + ".json"))
+    falhas = []
     for n, v in enumerate(visual, 1):
         def erro(m):
-            raise ValueError(f"cena {n}: {m}")
+            falhas.append(f"cena {n}: {m}")
         if v.get("estilo") not in ("dia", "noite") or v.get("camera") not in CAMERAS:
             erro("estilo ou camera invalidos")
         if not isinstance(v.get("itens"), list) or not 1 <= len(v["itens"]) <= 60:
             erro("itens: de 1 a 60")
+            continue
         for it in v["itens"]:
             for chave in ("peca", "segura"):
                 if chave in it and "{expressao}" not in it[chave] and not existe(it[chave]):
@@ -70,6 +72,8 @@ def confere(visual, cenas):
             for p in [{"nome": ps}] if isinstance(ps, str) else ps:
                 if not existe("poses/" + p["nome"]):
                     erro(f"pose inexistente: {p['nome']}")
+    if falhas:  # todos de uma vez: sao poucas correcoes
+        raise ValueError("; ".join(falhas[:20]))
 
 def gerar(job, motor, resposta=None):
     destino = os.path.join(job, "visual.json")
@@ -88,6 +92,8 @@ def gerar(job, motor, resposta=None):
     for tentativa in range(1 + CORRECOES):
         try:
             visual = extrai(ler(resposta) if resposta else gemini(prompt_visual(cenas, erro)))
+            if isinstance(visual, list):  # os exemplos vem como {"fala","dur","cena"}; a IA pode imitar
+                visual = [v.get("cena", v) for v in visual]
             confere(visual, cenas)
             with open(destino, "w", encoding="utf-8", newline="\n") as f:
                 json.dump(visual, f, ensure_ascii=False, indent=1)

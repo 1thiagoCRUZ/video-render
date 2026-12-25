@@ -87,7 +87,8 @@ int main(int argc, char** argv) {
             t.cheio(ret(0, 0, 576, 576), bib.cor(bib.estilo.em("fundo_previa"), bib.ler(nome)));
             bib.desenha(t, nome, tr);
             if (!t.salva(argv[4])) throw std::runtime_error("nao consegui gravar a imagem");
-            std::cout << "ok " << nome << " largura " << int(c.x1 - c.x0) << " altura " << int(c.y1 - c.y0) << "\n";
+            std::cout << "ok " << nome << " largura " << int(c.x1 - c.x0) << " altura " << int(c.y1 - c.y0)
+                      << " x0 " << int(c.x0) << " y0 " << int(c.y0) << "\n";
         }
         return 0;
     } catch (const std::exception& e) {

@@ -1,0 +1,106 @@
+{
+ "nome": "relogio_digital",
+ "tipo": "objeto",
+ "descricao": "Relogio digital com visor mostrando 00:00, proporcional a um personagem de 460 de altura.",
+ "ancora": [
+  0,
+  0
+ ],
+ "cores": {
+  "corpo": "#2C3E50",
+  "visor": "#111827",
+  "led": "#00FF66",
+  "detalhe": "#1A252F"
+ },
+ "itens": [
+  {
+   "elipse": [
+    0,
+    0,
+    75,
+    10
+   ],
+   "cor": "#000000",
+   "alfa": 0.25
+  },
+  {
+   "ret": [
+    -90,
+    -110,
+    180,
+    110,
+    18
+   ],
+   "cor": "corpo",
+   "traco": true
+  },
+  {
+   "ret": [
+    -78,
+    -98,
+    156,
+    4,
+    2
+   ],
+   "cor": "detalhe",
+   "traco": true
+  },
+  {
+   "ret": [
+    -74,
+    -92,
+    148,
+    74,
+    10
+   ],
+   "cor": "visor",
+   "traco": true
+  },
+  {
+   "d": "M -56 -72 L -56 -40 L -44 -40 L -44 -72 Z",
+   "cor": "led",
+   "alfa": 0.85,
+   "traco": true
+  },
+  {
+   "d": "M -34 -72 L -34 -40 L -22 -40 L -22 -72 Z",
+   "cor": "led",
+   "alfa": 0.85,
+   "traco": true
+  },
+  {
+   "elipse": [
+    -5,
+    -62,
+    3,
+    3
+   ],
+   "cor": "led",
+   "alfa": 0.85,
+   "traco": true
+  },
+  {
+   "elipse": [
+    -5,
+    -50,
+    3,
+    3
+   ],
+   "cor": "led",
+   "alfa": 0.85,
+   "traco": true
+  },
+  {
+   "d": "M 12 -72 L 12 -40 L 24 -40 L 24 -72 Z",
+   "cor": "led",
+   "alfa": 0.85,
+   "traco": true
+  },
+  {
+   "d": "M 34 -72 L 34 -40 L 46 -40 L 46 -72 Z",
+   "cor": "led",
+   "alfa": 0.85,
+   "traco": true
+  }
+ ]
+}

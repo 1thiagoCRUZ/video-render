@@ -1,0 +1,92 @@
+{
+ "nome": "smartphone_mensagem",
+ "tipo": "objeto",
+ "descricao": "Celular exibindo uma conversa de chat em grupo na tela, proporcional a um personagem de 460 de altura.",
+ "ancora": [
+  0,
+  0
+ ],
+ "cores": {
+  "corpo_celular": "#2B2D42",
+  "tela": "#EDF2F4",
+  "bolha_1": "#8D99AE",
+  "bolha_2": "#2B2D42",
+  "detalhe": "#D90429"
+ },
+ "itens": [
+  {
+   "elipse": [
+    0,
+    0,
+    35,
+    8
+   ],
+   "cor": "#000000",
+   "alfa": 0.25
+  },
+  {
+   "ret": [
+    -40,
+    -110,
+    80,
+    110,
+    14
+   ],
+   "cor": "corpo_celular",
+   "traco": true
+  },
+  {
+   "ret": [
+    -34,
+    -102,
+    68,
+    94,
+    8
+   ],
+   "cor": "tela",
+   "traco": true
+  },
+  {
+   "ret": [
+    -28,
+    -94,
+    45,
+    16,
+    6
+   ],
+   "cor": "bolha_1",
+   "traco": true
+  },
+  {
+   "ret": [
+    -17,
+    -74,
+    45,
+    16,
+    6
+   ],
+   "cor": "bolha_2",
+   "traco": true
+  },
+  {
+   "ret": [
+    -28,
+    -54,
+    38,
+    16,
+    6
+   ],
+   "cor": "bolha_1",
+   "traco": true
+  },
+  {
+   "elipse": [
+    0,
+    -106,
+    12,
+    3
+   ],
+   "cor": "#1A1A24"
+  }
+ ]
+}

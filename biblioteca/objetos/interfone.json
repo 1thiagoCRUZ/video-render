@@ -1,0 +1,64 @@
+{
+ "nome": "interfone",
+ "tipo": "objeto",
+ "descricao": "Aparelho de interfone de parede com alto-falante e botao",
+ "ancora": [
+  0,
+  0
+ ],
+ "cores": {
+  "corpo": "#DCD7C9",
+  "fundo_alto_falante": "#3F4E4F",
+  "botao": "#2C3539",
+  "luz": "#E8F9FD"
+ },
+ "itens": [
+  {
+   "ret": [
+    -35,
+    -120,
+    70,
+    120,
+    12
+   ],
+   "cor": "corpo",
+   "traco": true
+  },
+  {
+   "ret": [
+    -25,
+    -105,
+    50,
+    45,
+    8
+   ],
+   "cor": "fundo_alto_falante",
+   "traco": true
+  },
+  {
+   "d": "M -15 -90 L 15 -90",
+   "contorno": "luz",
+   "traco": 2
+  },
+  {
+   "d": "M -15 -80 L 15 -80",
+   "contorno": "luz",
+   "traco": 2
+  },
+  {
+   "d": "M -15 -70 L 15 -70",
+   "contorno": "luz",
+   "traco": 2
+  },
+  {
+   "elipse": [
+    0,
+    -35,
+    12,
+    12
+   ],
+   "cor": "botao",
+   "traco": true
+  }
+ ]
+}
